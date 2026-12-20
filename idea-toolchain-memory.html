@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Idea brief #6 (extension): Toolchain Memory — memory of the metered machine stack a program runs on: tools, credits, connectors, access. A validation page, not a product page.">
+<title>Toolchain Memory — what the program actually runs on (idea brief #6)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea briefs · research project · Dec 2026</small></a>
+    <nav aria-label="Site"><ul>
+      <li><a href="index.html">Start</a></li>
+      <li><a href="idea-program-memory.html">Backmatter</a></li>
+      <li><a href="idea-incident-memory.html">Round Two</a></li>
+      <li><a href="idea-delivery-history.html">Baserate</a></li>
+      <li><a href="idea-dependency-broker.html">Dependency Broker</a></li>
+      <li><a href="idea-escalation-memory.html">Escalation Memory</a></li>
+      <li><a href="idea-toolchain-memory.html">Toolchain Memory</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="report.html">Full report</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+<nav class="pagebar" aria-label="Page"><div class="wrap"><a href="index.html">Start</a><a href="compare.html">Compare</a><a href="report.html">Full report</a><a href="#main">Jump to top</a></div></nav>
+<div class="wrap">
+
+<section class="hero" aria-labelledby="h">
+  <p class="kicker">Candidate #6 · extension brief, added 2026-12-20 · provisional 20/30 on the fixed rubric · status: <span class="chip" role="status">a working hypothesis, never tested</span></p>
+  <h1 id="h">The program's dependency graph is now half machine. Nobody owns its memory.</h1>
+  <p class="lede">Programs used to depend on people and teams. They now depend equally on a metered stack — which tracker holds the promise, which assistant tool drafts the status, whose credit pool just ran dry, which connector is quietly down. When one of those dependencies dies, the work built on top of it keeps looking green, and the repair starts with archaeology. <strong>Toolchain Memory keeps the program-level memory of the machine stack: which tool a decision lives in, who lost access to what, whose quota is about to bite, and what breaks when a connector dies — with the affected work re-opened, not silently re-derived.</strong> A validation page, not a product page.</p>
+  <p class="note"><em>Why this page exists:</em> an <em>extension</em> brief — swept and added 2026-12-20, after the original shortlist, provisionally scored 20/30 on the same fixed rubric, not re-ranked (<a href="compare.html">see the comparison</a>). Distinguish it carefully from its nearest sibling: the <a href="idea-dependency-broker.html">Dependency Broker</a> remembers promises <em>between people</em>; this brief remembers the <em>machine</em> dependencies underneath them. Different artifact, different owner in the org, deliberately different page.</p>
+</section>
+
+<section class="section" aria-labelledby="actual">
+  <h2 id="actual">What a program actually runs on</h2>
+  <div class="evidence">
+    <p class="src"><strong>The stack is real, metered, and unremembered</strong><br>
+    Atlassian's Rovo documents the new normal (primary, fetched 2026-12-20): AI usage is metered in <em>credits</em>, pooled across the organization, <strong>non-rolling</strong>; allowances run 25/70/150 credits per user per month on Jira/Confluence tiers and 10× that on Service/Teamwork Collections; since December 3, 2026 usage past the allowance bills at <strong>$0.01/credit</strong> ($10 per 1,000) by default, capped only if an admin sets a spending cap. A generic AI prompt consumes 10–25 credits; a basic interaction, 10. Every initiative that leans on these tools now leans on a <em>quota</em> — and nothing in the org chart knows which initiative depends on which quota. <em>Credits are the visible edge of a much larger invisible dependency graph: connectors, subscriptions, entitlements, access.</em></p>
+  </div>
+  <div class="card"><h3 style="margin-top:.2rem">1 · Tools, credits, quotas</h3><p>The assistant that drafts weekly statuses, the credit pool it draws on, the plan caps that silently throttle it. The work doesn't stop when the credits do — it degrades quietly: less review, later updates, skipped analysis nobody notices missing until the escalation.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">2 · Connectors and access</h3><p>Every tool-to-tool link is a trust boundary: the MCP server the AI reads through, the shared drive the export lands in, the dashboard the exec actually opens, the seat the contractor lost on Friday. Access changes are the silent scope changes of modern programs.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">3 · The failure when a dependency dies</h3><p>A subscription lapses, a connector breaks, a quota runs dry, a vendor repricing kills a tier. The decisions and reports built on that tool keep looking valid — until someone needs the thing that no longer exists. Forgetting is cheap in the middle, expensive at the end.</p></div>
+</section>
+
+<section class="section" aria-labelledby="why-new">
+  <h2 id="why-new">Why now, and what's actually new</h2>
+  <ul>
+    <li><strong>The meters are new, the memory never existed.</strong> Org-pooled, non-rolling credits with default-on pay-as-you-go (Rovo, primary, Dec 2026) make cost/usage a first-class program variable for the first time. Cost control got dashboards; the <em>dependency</em> side — which promise lives in which metered tool, whose work stops when the meter does — got nothing.</li>
+    <li><strong>The barrier evidence agrees with the buyers' own surveys.</strong> This site's 252-respondent TPM survey already records two tied 41% barriers — <em>lack of access to paid tools</em> and <em>company policy/security limits</em> (<em>secondary-citation, directional</em>). A second instrument points the same way: Stack Overflow's 2025 developer survey — 84% use or plan to use AI tools; 53.3% cite platform cost as a barrier; 28.2% cite strict IT/InfoSec rules; 46.2% find integration with existing tools hard (primary fetch, 2026-12-20, top-2-agree sums computed from the page's Likert chart; different instrument, magnitudes differ). Access and policy are not edge cases anymore; they gate the work.</li>
+    <li><strong>Gateways govern traffic; nobody governs memory.</strong> The traffic layer has commoditized fast — Cloudflare AI Gateway ships "on all plans," Kong sells AI Gateway as a platform product line, Langfuse added routing plus traces, LiteLLM gives open-source virtual keys and budgets (all primary fetches, 2026-12-20). All of them meter <em>calls</em>. None of them knows that a June commitment depended on a connector that died in August. Gateway ≠ ledger.</li>
+    <li><strong>Honest counterweight:</strong> the workflow half of this lane is crowded — Tempo (budgets/capacity), Dart (tasks assignable to agents), Linear (AI triage), Planisware ("bring your own LLM") all sell pieces of stack-awareness inside their own suites (secondary roundups, two of them commissioned/vendor-funded, labeled in the report). The wedge must be the <em>cross-vendor, program-level</em> memory of what the stack was and what depended on it — not another in-suite dashboard.</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="diff">
+  <h2 id="diff">Who's already here (and why the shape still differs)</h2>
+  <div class="table-scroll"><table class="compare">
+    <caption>Checked 2026-12-20; primary where fetched, labels per row. None holds program-level memory of the machine stack.</caption>
+    <thead><tr><th scope="col">Already here</th><th scope="col">What it actually is</th><th scope="col">Why this isn't that</th></tr></thead>
+    <tbody>
+      <tr><td>Atlassian Rovo credits / Teamwork Graph</td><td>AI + metering inside one platform family: pooled credits, admin caps, org-wide context (primary docs, Dec 2026)</td><td>Knows its own meters and its own graph. Program dependencies that cross vendors — "this milestone depends on that quota" — are outside both</td></tr>
+      <tr><td>Cloudflare · Kong · Langfuse · LiteLLM · Vercel AI Gateway</td><td>Traffic governance: routing, budgets, hard stops, per-request cost logs (all primary docs, 2026-12-20)</td><td>Layer between an agent and a model. Zero project semantics: no promise, no milestone, no decision, no affected work</td></tr>
+      <tr><td>ITAM-for-AI vendors (e.g. Veeam's AI-tool management pitch)</td><td>License/hardware inventory for AI tools; onboarding via ITSM/ITOM/SecOps/GRC (<em>vendor marketing; not re-verified this pass</em>)</td><td>Inventory says what was <em>bought</em>; it cannot say what <em>breaks</em> when a line is cancelled — that lives in program context, not CMDB rows</td></tr>
+      <tr><td>PMO/work suites (OnePlan, Planisware, Tempo, Celoxis, monday)</td><td>Portfolio dependency mapping, capacity/budget views (<em>secondary roundups, incl. two commissioned/vendor-funded</em>)</td><td>In-suite visibility. The memory must span the tools the program actually runs on — which is by definition more than one vendor's suite</td></tr>
+      <tr><td>PM Synapse and adjacent "AI stack audit" claims</td><td>Knowledge workspace for eng PMs; its AI-stack-audit status is unconfirmed (<em>not re-verifiable this pass — JS shell</em>)</td><td>The claim's existence is a warning, not a wedge: someone is one step from naming this. The counter is the cross-vendor ledger with program semantics</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="section" aria-labelledby="how">
+  <h2 id="how">How the agent works</h2>
+  <div class="card"><h3 style="margin-top:.2rem">1 · Map the stack per initiative</h3><p>Which tools the program runs on (from tickets, docs, exports, SSO/identity where granted), which access paths it relies on, which quotas meter its work. The map is versioned: it reflects what the program depended on <em>at the time each decision was made</em>.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">2 · Watch the meters and the health</h3><p>Quota burn against allowance, connector health, access changes (a seat lost, a policy tightened), price changes that break a tier assumption. Alerts go to the program owner with context: <em>these three commitments are exposed if this quota runs dry this month.</em></p></div>
+  <div class="card"><h3 style="margin-top:.2rem">3 · Re-open decisions on dependency death</h3><p>When a tool, connector or entitlement dies, the ledger surfaces the decisions and reports built on it — with provenance — so the owner re-decides deliberately instead of discovering the breakage at delivery. Same rule as every brief here: memory that changes a decision, not a prettier dashboard.</p></div>
+  <p class="note"><strong>Kill-test written before building:</strong> if an access/quota alarm never changes a plan, a budget or a commitment, the ledger is decoration. Count plan changes attributed to alarms, not alarms delivered.</p>
+</section>
+
+<section class="section" aria-labelledby="who">
+  <h2 id="who">Who it's for</h2>
+  <p><strong>Who feels it:</strong> program/portfolio owners whose work silently degrades when quotas or connectors fail; PMOs sharing tools across programs with shared credit pools; IT/ITAM teams already asked to bless AI tools (they own inventory, not program context). <strong>Who would pay:</strong> the same escalation-adjacent budget families — program operations, PMO, and IT governance (ITAM already has a budget line; this is the layer ITAM cannot see). <strong>Buyer caveat (honest):</strong> ITAM/admin budget might swallow the purchase as a feature, and platform-bundled caps make "free" the baseline for cost control — the priced thing must be <em>dependency memory</em>, not metering.</p>
+</section>
+
+<section class="section" aria-labelledby="pricing">
+  <h2 id="pricing">Pricing hypothesis</h2>
+  <div class="pricing-grid">
+    <div class="card"><h3 style="margin-top:.2rem">Program</h3><p><strong>$149/mo flat</strong> per org branch (up to 3 initiatives, ~15 tools tracked)</p><p class="note">Must price under the cost of one blocked week; flat and team-shaped, consistent with this site's standing thesis against metered per-seat AI.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">Department</h3><p><strong>from $499/mo</strong> — cross-branch stack ledger + access-change flow</p><p class="note">Where ITAM/PMO budget meets program operations. The admin flat price must survive the "platform gives this free" objection from Rovo-class bundles — hence the dependency scope, not the metering.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">Pilot</h3><p><strong>$149 · one org branch · two weeks</strong> — human-run stack-ledger audit invoice-first</p><p class="note">Invoice-first test: if the audit sells, the instrumented ledger is the graduation path, not the product.</p></div>
+  </div>
+  <p class="note">A pricing <em>hypothesis</em> (labeled): inferred from adjacent shapes (Rovo's admin-capped pooled-credit model, gateway budgets, ITAM pricing families — see report §3/§9) — not from pricing research. No price on this page has been tested with a buyer.</p>
+</section>
+
+<section class="section" aria-labelledby="test">
+  <h2 id="test">The cheapest way to find out if anyone pays</h2>
+  <div class="card"><h3 style="margin-top:.2rem">Run</h3><p>1) Ten conversations with program owners and ITAM/AI-tool admins: <em>which AI tool ran dry this month, whose quota was it, what work stalled, where does the record of that live today?</em> 2) For two branches, build the stack ledger by hand (tools, quotas, connectors, decisions at risk) and sell it as a <strong>$149 stack-ledger audit</strong>. 3) The demo is the punchline: "here are the four commitments exposed if this quota runs dry next quarter."</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">Kill criteria (written before the interviews)</h3><p><strong>7 of 10 already cover usage via native platform caps (Rovo cap, gateway budgets, LiteLLM keys) or a SaaS-management suite → stop</strong> (lane closed; publish it). <strong>Fewer than 5 of 10 report any quota/policy-caused blocked work → stop</strong> (the problem doesn't exist at this size). Anything between → audit-first as above, instrument only after the first paid audit.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">Seed channels (plans only — nothing on this site sends anything)</h3><p>Program-operations and PMO communities, ITAM/admin practitioner forums, eng-leadership Slack/Discord communities, and the AI-for-TPMs Substack orbit. <em>Recruit where the budget line already exists.</em></p></div>
+  <p style="margin-top:1rem"><a class="btn" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Toolchain%20Memory%20-%20request%20early%20access&amp;labels=validation%2Cidea-6&amp;body=Which%20AI%20tool%20ran%20out%20of%20quota%20on%20your%20program%20this%20quarter%3F%0AWhose%20quota%20was%20it%2C%20and%20what%20work%20stalled%3F%0AWhere%20does%20the%20record%20of%20your%20program%27s%20tool%20dependencies%20live%20today%3F">Request early access (opens a prefilled GitHub issue)</a></p>
+  <p class="note">This is a validation page, not a signup form — the link opens a prefilled issue; there is no product behind it.</p>
+</section>
+
+<section class="section" aria-labelledby="obj">
+  <h2 id="obj">“I wouldn't pay for this because…”</h2>
+  <details class="card"><summary><strong>“Gateways and dashboards already show the meters.”</strong></summary><p>They show <em>calls and cost</em> — traffic. The missing object is the dependency: which decision or commitment rests on the tool that just died. Dashboards will tell you spend; they will never tell you "three committed milestones silently lost their analysis when this quota ran dry." Different layer, different buyer job.</p></details>
+  <details class="card"><summary><strong>“ITAM already inventories our AI tools.”</strong></summary><p>Inventory is what was bought; the program question is what <em>depends</em> on it. ITAM rows don't carry milestones, commitments or decision provenance — they can't reopen the work when a line is cancelled. ITAM is the natural integration partner and the natural competitor for the budget; the audit's job is to find out which.</p></details>
+  <details class="card"><summary><strong>“Platforms provide this bundled — the caps are enough.”</strong></summary><p>Caps control spend inside a platform; the memory problem is across platforms and across the program's own artifacts. Rovo's pooled, non-rolling credits are a strong cost tool, not a ledger — and the access/policy barriers (53.3% cost, 28.2% IT/InfoSec rules — second instrument, primary fetch) say the pain is in the seams between platforms, which is exactly where a platform won't build first.</p></details>
+  <details class="card"><summary><strong>“PMO suites will ship it.”</strong></summary><p>Plausible — Tempo, OnePlan, Linear, Planisware all sell adjacent views (secondary roundups, labeled). Their architecture stops at their own suite boundary. The defensible core is the cross-vendor stack ledger with program semantics and access history; the suites are distribution and integration targets, not the wedge.</p></details>
+</section>
+
+<section class="section" aria-labelledby="rel">
+  <h2 id="rel">Related</h2>
+  <ul>
+    <li><a href="idea-dependency-broker.html">The Dependency Broker</a> — the people-side sibling: promises between teams, not machine dependencies.</li>
+    <li><a href="idea-escalation-memory.html">Escalation Memory</a> — the other extension in this pass: the queue that remembers.</li>
+    <li><a href="compare.html">Compare the ideas</a> — scoring and reasoning (this brief is appended, provisional).</li>
+    <li><a href="report.html">Full report</a> — sources, access dates, confidence labels, and the fetch log for this extension pass.</li>
+  </ul>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Research compiled Dec 20, 2026 · static site, no tracking, no cookies, system fonts only.<br>Working codename; no trademark search performed. Pricing is a labeled hypothesis. <a href="compare.html">Compare</a> · <a href="report.html">Report</a> · <a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
