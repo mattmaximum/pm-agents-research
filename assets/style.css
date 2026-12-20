@@ -111,7 +111,9 @@ pre code { display: block; background: rgba(25,22,18,.055); padding: .9em 1em; b
 .prose p, .prose li { hyphens: auto; }
 
 /* ---------- pricing table ---------- */
-.table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); padding: .85rem .95rem; }
+.table-scroll { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); padding: .85rem .95rem; box-sizing: border-box; }
+main { min-width: 0; }
+section { min-width: 0; }
 .compare dl { display: grid; grid-template-columns: 9.5rem 1fr; gap: .35rem .9rem; margin: 0; }
 .compare dt { font: 600 .72rem/1.5 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
 .compare dd { margin: 0; font-size: .95rem; }
@@ -147,5 +149,5 @@ blockquote { margin: 1.2rem 0; padding: .2em 1.2em; border-left: 3px solid var(-
   .hero { padding-top: 1.8rem; }
   .compare dl { grid-template-columns: 1fr; gap: .1rem 0; }
   .compare dt { margin-top: .8rem; }
-  .spec { display: block; }
+  .spec { font-size: .92rem; }
 }
