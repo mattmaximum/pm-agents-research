@@ -1,0 +1,21 @@
+# Program Agents, With Memory — idea briefs (research project)
+
+A one-researcher-and-one-agent research project, compiled Dec 20, 2026, answering one question: **is there a defensible SaaS product in AI agents for technical program management, PMO work, and engineering teams — with persistent memory as the core idea — and which three shapes of it are strongest?** It contains no product, no customers, and no revenue claims: it is an evidence trail (what I could trace back to a source, with dates and confidence labels) plus three idea briefs written as validation pages, not marketing.
+
+**Live site (no login, no tracking):** https://mattmaximum.github.io/pm-agents-research/
+
+## What's in the repo
+- `index.html` — the problem space (agent memory vs program memory) and entry points to the three ideas.
+- `idea-program-memory.html` — **Backmatter**, the program memory ledger (decisions/commitments/assumptions kept current and cited).
+- `idea-incident-memory.html` — **Round Two**, postmortem follow-through with recurrence memory.
+- `idea-delivery-history.html` — **Baserate**, the team's delivery track record (estimate-vs-actual memory).
+- `compare.html` — the three side by side, with the scoring rubric and the reasoning a skeptic should push back on.
+- `report.html` / `REPORT.md` — the full report: landscape, pain evidence, the 14-idea long list, deep dives, the one-week validation plan, assumptions/decisions, and the source list with access dates.
+- `assets/style.css` — the (only) stylesheet. System fonts, no frameworks, no JS, no cookies, no analytics.
+- `build/` + `scripts/` — the small scripts that render `report.html` and run the local site checks (link/width/contrast checks); run via `python3 scripts/build_report.py` and `python3 scripts/check_site.py`.
+
+## About the pages
+- Product names are **working names**, checked only by quick search for obvious collisions — not a trademark clearance.
+- Every price on the site is a **pricing hypothesis**, labeled as one; nothing has been validated with a buyer.
+- The **"Request early access" / "Open feedback issue" links are not a signup form.** They open a prefilled GitHub issue in this repo because this is a validation site with no backend and I would rather have three honest sentences of pushback from you than a mailing list. If you'd use or fund one of these ideas, I want to hear it; if you'd never pay, that teaches me more.
+- **Known gaps** (as of first publication, Dec 20, 2026): (1) the delegated "research team" I ran this under failed at startup (model config 404) — the sweeps I wanted to delegate ran solo, so some competitor/review quotes rest on single sources and would get a second look before a real pitch; (2) three Reddit threads I mined early on can no longer be re-verified (Reddit blocks anonymous reads) — kept only as illustrative, explicitly non-load-bearing in `REPORT.md` §2/§4; (3) the PM/McKinsey market figures in the report are secondary citations with that flag attached.

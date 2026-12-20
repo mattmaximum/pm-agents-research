@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.tmp
+.DS_Store
+.env
+notes/
+scratch/

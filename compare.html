@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Side-by-side comparison of the three candidate ideas — Backmatter, Round Two, Baserate — with scoring rubric, risk profiles and recommendation.">
+<title>Compare the three ideas — rubric, scores, recommendation</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea briefs · research project · Dec 2026</small></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="idea-program-memory.html">Backmatter</a></li>
+        <li><a href="idea-incident-memory.html">Round Two</a></li>
+        <li><a href="idea-delivery-history.html">Baserate</a></li>
+        <li><a aria-current="page" href="compare.html">Compare</a></li>
+        <li><a href="report.html">Full report</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<section class="hero">
+  <p class="kicker">Side by side</p>
+  <h1>Three different bets wearing the same “AI memory” shirt.</h1>
+  <p class="lede">All three ideas share one premise — persistent, team-level memory beats another chat box — and differ on everything else: who hunts them for use, which ritual they attach to, and where they can die. Read together they are also a hedge: whoever builds one should treat the other two as later modules, not competitors.</p>
+</section>
+
+<section class="section" aria-labelledby="rubric-h">
+  <h2 id="rubric-h">The rubric (fixed before scoring)</h2>
+  <p class="prose">Six factors, 0–5 each, max 30. <strong>Pain</strong> — how frequent and how expensive is the pain. <strong>WTP</strong> (willingness to pay) — can you name the person with the budget, and is there an existing line item to take money from? <strong>Diff</strong> (differentiation) — is memory the differentiator or a feature an incumbent can bolt on? <strong>Adopt</strong> — integration surface, behaviour change, security-review friction (5 = easy). <strong>Build</strong> — how cheap is a credible MVP (5 = cheap). <strong>Defend</strong> — does data compound; is there switching cost? Scores are the author's judgment, calibrated against cited sources — treat as inferred, not measured.</p>
+</section>
+
+<section class="section" aria-labelledby="table-h">
+  <h2 id="table-h">One screen, everything that differs</h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Scroll sideways on a phone — the same fields appear stacked below the table.</caption>
+    <thead>
+      <tr><th scope="col">&nbsp;</th><th scope="col">Backmatter</th><th scope="col">Round Two</th><th scope="col">Baserate</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">One-liner</th><td>The program memory ledger: decisions, commitments, assumptions — kept current and queryable.</td><td>Incident follow-through: every corrective action chased to closure; recurrence checked against history.</td><td>The team's delivery track record: estimate-vs-actual memory, used at planning time.</td></tr>
+      <tr><th scope="row">Memory kind</th><td>Decision memory (what we decided and why)</td><td>Failure memory (what broke and what we said we'd do)</td><td>Outcome memory (what actually happened last time)</td></tr>
+      <tr><th scope="row">Ritual it attaches to</th><td>Weekly status cycle / decision log</td><td>Postmortem + next incident</td><td>Planning session / estimate</td></tr>
+      <tr><th scope="row">Main user</th><td>PMO &amp; TPM; EMs for the query side</td><td>SRE &amp; eng leadership (VP Eng/CPO)</td><td>Eng managers; the PMO steering cycle</td></tr>
+      <tr><th scope="row">Buyer (who pays)</th><td>Head of PMO / director of engineering</td><td>Director of engineering (SRE-led variants: VP Eng)</td><td>Director of engineering; PMO at larger orgs</td></tr>
+      <tr><th scope="row">Total score</th><td><strong>23/30</strong> (P5 W4 D4 A3 B3 F4)</td><td><strong>21/30</strong> (P4 W4 D3 A3 B3 F4)</td><td><strong>21/30</strong> (P3 W3 D5 A2 B3 F5)</td></tr>
+      <tr><th scope="row">Wedge segment</th><td>Mid-size orgs (100–2,000 eng) running multi-quarter programs with 1+ dedicated TPMs</td><td>Eng orgs that adopted postmortems and watch action items decay; 200+ eng with real incident volume</td><td>Orgs with mature trackers (Jira/Linear/GitHub) and “we plan as an organization” rituals; agencies/studios with client delivery too</td></tr>
+      <tr><th scope="row">Why people would pay</th><td>Re-debated decisions burn planning days and ship contradicted promises; compliance pressure for audit trail is rising</td><td>“Same incident twice” is career-limiting; insurance/regulators and incident-review frameworks increasingly expect action closure</td><td>Overruns are the #1 stated PM pain in practitioner threads; calibration data is the untapped moat — incumbents can't see team history and incentive-choked managers won't audit it</td></tr>
+      <tr><th scope="row">Sharpest competitors</th><td>Unblocked (decision-context layer, dev-tooling buyer); the 2026 AI-PM cohort (Coworked Harmony, BotPM, Lotse, Empwr, Strova…); Rovo bundling</td><td>incident.io / FireHydrate / Rootly (action-item tabs exist); Jira SM modules; Opsguide-style reliability consultancies</td><td>Rovo (bundled inside Jira/Confluence seat-prices, org-pooled credits); flow/cycle-time analytics (Keypup, Minware); the 2026 AI-PM cohort — all crowded in the draft-output layer, not the team-evidence layer</td></tr>
+      <tr><th scope="row">The moat, stated honestly</th><td>The record itself: six months of cited, team-trusted context has switching cost. Infrastructure underneath (mem0/Zep/Letta) is plumbing — the domain schema + trust is the moat.</td><td>Medium: action tracking can be copied, but the recurrence index across years of incident memory cannot — it compounds with every closed postmortem.</td><td>High: the org's own calibration curve. Nobody else can replicate your estimate-vs-actual history, and its accuracy compounds.</td></tr>
+      <tr><th scope="row">The honest kill-risk</th><td>“The bot knows things” may be a demo feature, not a paid product — and incumbents (Rovo/Asana AI) can bolt on memory-shaped answers fast. Mitigation: ship where no PM sits full-time (PMO-less teams), win there first.</td><td>Cleanest story of the three — and the narrowest market: fewer orgs, lower seat counts, and the tool's value ceiling is bounded by incident volume (a healthy org's incident count falls as the tool works).</td><td>Lowest pain-score: teams may actively <em>dislike</em> planning data that reads them (cycle-time dashboards proved this); a tool that names bad estimates threatens the social ritual that makes estimates polite.</td></tr>
+      <tr><th scope="row">Buyer caveat</th><td>If the PMO layer rolls up into one vendor bundle (Atlassian-first), integration <em>deeper</em> than Slack/Jira gets harder to sell — build API-first on day one.</td><td>Where SRE/incident tooling already has a budget line (incident.io-style tiers), this replaces an <em>existing</em> line item — cleanest WTP story of the three.</td><td>Two buyers to serve (PMO + EM); if the security questionnaire kills mid-market team plans, PMO-rollup pricing has to carry the model.</td></tr>
+      <tr><th scope="row">Pricing hypothesis</th><td>$99/mo flat team tier (≤8 seats) + ~$15/extra seat; $349/mo department tier; no credits.</td><td>$29/user/mo team tier + $149/mo “program” tier for incident managers (on-call paging NOT included — that's where incident.io's moat lives).</td><td>flat $149/program/mo + Org tier from $999/mo — team-priced, never per-person scored.</td></tr>
+      <tr><th scope="row">Cheapest demand test</th><td>15 interviews + seed 5–8 team pilots via r/projectmanagement &amp; the Substack/LinkedIn crowd; instrument ledger write/lookup counts.</td><td>Offer a paid “decision-debt audit”-style wedge service (a <em>follow-through audit</em>: how many action items from your last 20 postmortems actually closed?) to 5 eng orgs via LinkedIn + r/ExperiencedDevs.</td><td>Give the estimate-calibration report away free to 10 teams as a PDF/email experiment (manual, human-produced, from their own Jira export); conversion to $1 = demand signal.</td></tr>
+      <tr><th scope="row">Verdict</th><td><strong>Pursue first.</strong> Broadest surface, highest pain × WTP, and the memory-theory bet: a team's decision record maintained by an agent, not fed by one.</td><td><strong>Pursue as second/beta.</strong> The cleanest “would they pay” story (budget-holders fear recurrence) and the right shape to follow a wedge team: attach to incident review, stay inside chat (Slack/Teams are <em>not</em> an incumbent here — the graveyard they describe is Slack <em>plus docs</em>, which is your market), and keep <em>action tracking</em> as the wedge rather than “memory” as the pitch.</td><td><strong>Bundle later.</strong> Highest differentiation on paper but weakest demand evidence — and its first version can live <em>inside</em> Backmatter as “what happened last time” recall — plus the one place a per-seat model could choke growth is exactly where the buyer already trusts dashboards less.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rank-h">
+  <h2 id="rank-h">The ranking, and the reasoning a skeptic should push back on</h2>
+  <ol class="prose">
+    <li><strong>Backmatter (23) — pursue first.</strong> Highest pain + WTP combination; the ledger IS the product, so memory can't be commoditized away by a model upgrade. Costs: broadest surface means vaguest positioning, hence the four-question wedge.</li>
+    <li><strong>Round Two (21) — pursue second (or as the wedge's first module after Backmatter).</strong> Different buyer (director of eng / SRE), different ritual (incident review), different memory (failure modes, not decisions). Evidence strong, market narrower.</li>
+    <li><strong>Baserate (21) — bundle after.</strong> Highest defensibility (compounding calibration data), lowest adoption score because it asks planners to argue with their own numbers — the graveyard of cycle-time theatrics is real, and “surfacing” data that embarrasses people is how measurement tools die.</li>
+  </ol>
+  <p class="note">What was deliberately <em>not</em> shortlisted: the status-delta compiler (the most <em>felt</em> pain of the fourteen — and almost no moat; Rovo/Asana already draft status from task activity; kept as the wedge feature <em>inside</em> Backmatter), dependency-relationship trackers (they map to the dependency-matrix tool families rather than a defensible wedge), org-context servers (a well-funded knife-fight — Unblocked and the Rovo/AgentCore platform families are already there — and they sell to dev-tooling buyers, not TPM-led ones), and portfolio memory for big PMOs (enterprise sales-led shape; fails the “no six-month security review” test).</p>
+</section>
+
+<section class="section" aria-labelledby="cta-h">
+  <div class="cta-band">
+    <h2 id="cta-h">Which one would you buy first?</h2>
+    <p>The whole point of this site is to be proven wrong early, in private. A two-minute issue on any page's CTA — “I'd buy this if / I'd never buy this because” — moves the research more than any signup form.</p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Research compiled Dec 20, 2026 · static site, no tracking, no cookies, system fonts only.<br>Sources, scores and confidence labels: <a href="report.html">REPORT.md / report page</a> · code &amp; notes: <a href="https://github.com/mattmaximum/pm-agents-research">github.com/mattmaximum/pm-agents-research</a></p>
+  </div>
+</footer>
+</body>
+</html>

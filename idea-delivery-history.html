@@ -1,0 +1,149 @@
+<parameter=content>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Idea brief: Baserate, the delivery track record layer — estimate-vs-actual memory that changes planning, not dashboards.">
+<title>Baserate — your delivery track record (idea brief)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-accent="teal">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea brief No. 3 — outcome memory · scored 21/30</small></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="idea-program-memory.html">Backmatter</a></li>
+        <li><a href="idea-incident-memory.html">Round Two</a></li>
+        <li><a aria-current="page" href="idea-delivery-history.html">Baserate</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="report.html">Full report</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<section class="hero">
+  <p class="kicker">Working name: <strong>Baserate</strong> · validation brief, not a product</p>
+  <h1>Every team has a delivery track record. Almost none can read theirs.</h1>
+  <p class="lede">Planners don't need another dashboard. They need the outside view: <em>what historically happens when this team takes on work like this.</em> The raw evidence for that answer already exists — scattered across years of tickets, milestones and replanned epics — but it can't be used as memory, so every planning cycle starts cold, and the planning fallacy stays undefeated. <strong>Baserate rebuilds the team's estimate-vs-actual history — including the basis each estimate was made on — and puts it back on the table at planning time.</strong></p>
+  <p><a class="btn" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Baserate%20-%20request%20early%20access&amp;labels=validation%2Cidea-3&amp;body=What%20is%20your%20team%27s%20plan-vs-actual%20ratio%20on%20the%20last%20three%20estimates%3F%0AWho%20owns%20planning%20calibration%20today%3F%0AWhere%20would%20you%20use%20this%20first%20%E2%80%94%20planning%20reviews%2C%20client%20commitments%2C%20or%20kick-off%20approvals%3F">Request early access (opens a prefilled GitHub issue)</a></p>
+  <p class="note" style="margin-top:.6rem">Why the name: in forecasting research, the <em>base rate</em> is what happened to comparable cases before this one — reference-class forecasting (the planning fallacy / outside-view literature: Kahneman &amp; Tversky on the planning fallacy, Flyvbjerg on reference-class forecasting) names it as the strongest anchor a forecast can have — and the thing most planning processes skip. <a href="report.html">Evidence and confidence labels: <a href="report.html">full report</a>.</p>
+</section>
+
+<section class="section" aria-labelledby="prob-h">
+  <h2 id="prob-h">The problem: an organization that cannot remember its own delivery record</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:.2rem">History doesn't repeat here; nobody reads it</h3>
+      <p>Large IT projects run 45% over budget and deliver 56% less value than predicted when they miss — McKinsey/Oxford's study of 5,400 projects, cited via Fora Soft's 2026 hiring guide (secondary citation — verify against the primary study before quoting; <a href="report.html">report §4</a>). The reason these numbers never shrink isn't ignorance of the base rate; it's that no team has its <em>own</em> record in usable form. Your last forty estimates, each with the reasoning behind it and the actual outcome that followed, are worth more at the next planning session than any market-benchmark blog.</p>
+      <p>Practitioner evidence agrees on the mechanism from the other direction: people ask AIs to <em>reconcile their own threads</em> (one r/projectmanagement thread describes that exact hand-paste ritual — community-sourced and <em>not re-verifiable</em> on 2026-12-20 (Reddit blocks anonymous reads), so this page flags it as illustrative only) — and the survey cohort's most-wanted next capability is memory-shaped: “help me think through what the status <em>actually</em> means,” with cross-project dependency reasoning listed as an under-served use case by 38–42% of respondents.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">Why nobody sells this today</h3>
+      <p>The two adjacent families stop short:</p>
+      <ul>
+        <li><strong>Cycle-time analytics</strong> (Flow/Linear-style, VSM dashboards) tell you <em>where</em> work slowed. Nobody treats last year's slowness as evidence <em>at the moment the next promise is made</em>. It's also why many of them stall: dashboards change what managers see, not what planners can defend.</li>
+        <li><strong>Estimation tools</strong> (from consulting-style effort benchmarks to vendor “AI program managers” with planning modules) import <em>someone else's</em> base rates — generic industry distributions, not your team's record. Same reason forecasters trust a reference class: generic bases move estimates less than true class history does.</li>
+      </ul>
+      <p class="note">Honest flag: the survey cohort (252 TPMs; 63% from 3,000+ person enterprises) sits <em>above</em> this site's assumed 100–2,000 engineer buyer. The demand signal transfers; the procurement path may not. That's why Baserate's pricing hypothesis (§ below) starts below team-plan thresholds — and why the pricing hypothesis runs flat-team first, not per-seat — and why it ranks third with eyes open.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-h">
+  <h2 id="how-h">How it works</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:.2rem">1 · Import the paper trail</h3><p>Read Jira/Linear/GitHub + the places commitments hide (planning docs, release notes, client scopes). Rebuilds two things per unit of work: the <em>original promise</em> (date/effort/scope as first written, with its source link) and the <em>actual</em> (when it really finished, what slipped, what changed).</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">2 · Build the calibration store</h3><p>Every delivery unit becomes one row of the team's track record: type of work · team · environment · assumptions · estimate-basis · actual days · variance. Team-scoped, not person-scoped — this is team memory, deliberately not performance telemetry (see Objections).</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">3 · Answer at planning time</h3><p>New work arrives in planning: “work like this took this team a median of <em>x</em> real weeks across the last <em>n</em> episodes — and your stated assumptions differ in these two places.” <em>Cite-first.</em> No answer without the receipts (that's the audit feature the paid tier keeps).</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">4 · Two rituals, one loop</h3><p>Planning-time: <em>before</em> the promise — “the last three migrations ran 3.1×,” so dates, scope or support can be changed now, while options still exist. Delivery-time (optional weekly digest, on request): who/what is drifting into a pattern that's been late before. The promise of the whole product is one sentence, defensibly answered: <em>this is what actually happens when we do this.</em></p></div>
+  </div>
+  <div class="evidence" style="margin-top:1.3rem">
+    <strong>The memory angle, stated plainly:</strong> this is the purest <em>program-memory</em> play of the three — outcome memory, not conversation memory. Rovo, Asana AI and Co all generate the <em>output</em> (draft report, draft sprint plan). Baserate's bet: the output tier is a crowded land-grab (it's now a checklist — Copilot, Rovo and the AI-PM startups already do "draft" — and the "verification tax" makes untrustworthy outputs actively expensive); the <em>evidence</em> tier underneath is the scarce, defensible one, and it's exactly the two that the under-served-demand data points to (dependency reasoning + "what this <em>means</em>"). It's also the only one where each year of use <em>increases</em> the moat: your calibration curve has no substitute source. If it wins, it wins because history compounds.
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-h">
+  <h2 id="who-h">Who it's for</h2>
+  <p><strong>Buyer:</strong> Directors/VPs of Engineering and PMO leads at product orgs (100–2,000 engineers) with mature trackers and a planning ritual to inject; <strong>and</strong> — flagged honestly, because it's the cleaner-pay story despite the smaller market — agencies, studios and consultancies whose <em>client</em> promises are their P&amp;L, where a calibration ledger is literally a pricing asset.</p>
+  <p><strong>What that looks like:</strong> the 80-engineer product org where “six weeks” means nine; the agency that quotes on gut and learns the truth in the retro. No personal surveillance by design (teams, not people, are the unit) — it's both the ethics answer and the adoption answer.</p>
+</section>
+
+<section class="section" aria-labelledby="alt-h">
+  <h2 id="alt-h">What exists today (and why the space isn't closed)</h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Competitor set verified 2026-12-20 (sources and dates in the report). This section is longer than the others because the adjacent land here is crowded.</caption>
+    <thead><tr><th scope="col">Adjacent today</th><th scope="col">What they actually sell</th><th scope="col">Why it's not this</th></tr></thead>
+    <tbody>
+      <tr><td>Flow-evidence-style cycle-time tools (Cycle/GitPush, Linear Insights, Jira's Advanced Roadmaps, Teamwork's time+profitability tier)</td><td>Analytics and dashboards over <em>present</em> work: throughput, time-in-state, budgets, margin</td><td>“Where did we slow down?” — not “what did we promise before, and on what basis?” Nobody turns the chart into an evidence base for a defensible date.</td></tr>
+      <tr><td>AI program managers with planning modules (Luna, Empwr, Strova, plus 2026 entrants Coworked Harmony, BotPM, Lotse — verified this sweep)</td><td>Status rollups, risk surfacing, roadmap “intelligence” (Luna) / cross-functional program management (Empwr) / standup-driven team dashboard (Strova)</td><td>Reporting <em>output</em> at enterprise price points (or per-seat team tools that read standups and score velocity — the team-facing shape of the same idea); none rebuilds the org's promise→actual calibration ledger or answers <em>at planning time</em> with it</td></tr>
+      <tr><td>Generic estimation benchmarks (construction-style cost data services; consulting rate cards)</td><td>Industry-distribution reference data</td><td>Base rates bought, not earned — someone else's median has no team, environment or assumptions in it, so it's weak on your team's next date (that's exactly what reference-class forecasting warns about)</td></tr>
+      <tr><td>Rovo agents (inside Jira/Confluence) and generalist AI-agent platforms</td><td>Agent platforms that <em>could be asked</em> “what did we ship last quarter”</td><td>Generalist assistants without a team-memory store: no team-scoped calibration memory to cite, and answers you must trust anyway (the "verification tax" again)</td></tr>
+      <tr><td>PM-for-hire marketplaces (Toptal-style networks; Fractional-PM platforms)</td><td>Human PM capacity by the hour</td><td>The human ceiling for this idea: the moment Baserate reads as “tool that grades people,” PM-for-hire marketplaces and human judgment are outside options that win — this is a <em>category</em> risk (see <a href="report.html">report §6</a>), and “no surveillance / team-not-person” is a design constraint with teeth, not marketing copy</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-h">
+  <h2 id="faq-h">Objections the front line will raise</h2>
+  <div class="grid2">
+    <details class="card" open><summary><strong>“Nobody will buy a tool that grades them.”</strong></summary><p>Correct — and that's the risk we ranked lowest for a reason: the wedge use is <em>defensible date-setting</em>, not surveillance. It says “work like this ran 3.1×” the way an estimator or a reference-class workshop would, so you can quote the record (or quietly stop being the only one who can't); teams that <em>don't</em> want calibration conversations are teams that won't adopt regardless of pricing. The design line that makes the objection survivable: no individual scores, ever, and no per-person pricing.</p></details>
+    <details class="card"><summary><strong>“My tracker's data is too dirty for this to read.”</strong></summary><p>Partly true, and where the moat starts to earn its keep: reconstructing the <em>promise</em> means reading narrative (title/desc/comments) — tickets, docs and chat — not only structured fields. We also treat “first-run report card” as a sales tool: if the calibration ledger is under ~40 records for one team, a PM/tech-lead can run it by hand (see §7 interview script for the script we'd actually run), which is both an honest MVP and cheap demand validation.</p></p></details>
+    <details class="card"><summary><strong>“Linear/Atlassian will ship this as a feature.”</strong></summary><p>Plausible — Linear's AI layer (agents + workflow) and Atlassian's “Teamwork Graph” (Rovo's context layer) both run toward cross-tool memory. The defense is that a <em>vendor-neutral</em> cross-tool ledger can read Jira <em>and</em> Linear <em>and</em> GitHub and chat together, while incumbents monetize their own walled data layers and don't want to be everyone's audit trail. The bet is the trust layer (see the trust thesis in <a href="report.html">report §1</a>).</p></details>
+    <details class="card"><summary><strong>“We're not a Jira shop.”</strong></summary><p>Then this page is probably a different buyer's page — read it for the idea, not your tool stack. This idea's demand <em>is</em> strongest in agencies/studios and delivery shops with client commitments and per-eng budgets, and its <em>supply</em> risk (perception as surveillance) is why the design starts team-scoped. A services firm might be the very first customer — say so in the issue; that input is also data.</p></details>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="price-h">
+  <h2 id="price-h">Pricing hypothesis <span class="chip">hypothesis — not validated</span></h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Three things this pricing is designed to survive: (a) mid-size org team budgets where a sub-$500/mo credit card decision beats a procurement cycle; (b) the per-seat ceiling (per-seat pricing punishes exactly the team-size growth this tool assumes); (c) agencies, where the real constraint is billable-margin optics, not user count.</caption>
+    <thead><tr><th scope="col">Hypothesis</th><th scope="col">Sketch</th><th scope="col">Why</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Studio / Program</strong></td><td><strong>flat $149/mo</strong> (one program or team; includes a monthly calibration report)</td><td>Undercuts any per-seat logic and stays sub-$500 team-budget territory; “calibration report” is the sellable object (an agency buys <em>proof</em>, not a dashboard)</td></tr>
+      <tr><td><strong>Org</strong></td><td><strong>from $999/mo</strong> — N programs, cross-team reference classes (compare <em>between</em> teams' history — the reference-class play)</td><td>Compliance and audit buyers pay for evidence; the moment Baserate can answer auditors' questions, it sits adjacent to the compliance budget — and 41% of the 252-survey cohort already names security policy as an AI-tool blocker</td></tr>
+      <tr><td><strong>Pilot</strong></td><td><strong>$500 flat</strong> — 4 weeks, one project, history imported back 18 months</td><td>Below the enterprise-POC graveyard but above a “let's kick tires” trial; forces a named experiment (e.g. “calibrate the next three estimates on historicals”) that yields a clean yes/no either way</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Counter-theses worth testing: a $99/mo tier below everything here (agencies are price-sensitive by nature, and a $99 price could move agencies to buy two), and — the inverse — a services-pricing frame ($999/quarter audit subscription) if the market reads Baserate as “the tool that makes you safe,” not “the tool that grades you.” Both arms belong in the interview script (§7).</p>
+</section>
+
+<section class="section" aria-labelledby="mvp-h">
+  <h2 id="mvp-h">What the MVP cuts (and what it keeps)</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:.2rem">Cut</h3><ul><li>Task creation, sprint tooling, dashboards for their own sake (no velocity theater)</li><li>Anything that reads as individual scoring — people are not the unit of analysis</li><li>Personal PM assistants (ChatGPT-shaped wrappers) — the moat is <em>maintained team memory</em>, not a chat window</li><li>Realtime alerts / auto-crawl on day one — start: history import + planning-time answers + (optional) weekly digest</li><li>Estimation engines; no “confidence %,” no “predicted delivery” — that's how trust dies</li></ul></div>
+    <div class="card"><h3 style="margin-top:.2rem">Keep</h3><ul><li>Rebuild the promise (as first written, with basis) and log the actual (with variances)</li><li>Queryability <em>at planning time</em>, team-scoped</li><li>Cite-first answers: every number back to the ticket/document/chat source</li><li>Start with 18 months + one team: small, true, boringly auditable</li><li>Export: the audit-ready trace (answers + sources) is the deliverable</li></ul></div>
+  </div>
+  <p class="evidence"><strong>How we'd know the demand is real (cheapest honest test):</strong> the report's §7 has Baserate's version: hand-produce the <em>Calibration Ledger Report</em> — from an org's own exports, list its last 15–25 non-trivial estimates against actuals — and interview 10–15 eng/PMO leads (LinkedIn + r/ExperiencedDevs + r/projectmanagement + the AI-for-TPMs Substack crowd) with the report as bait. A PMO director paying $500 to calibrate their next planning round <em>and</em> arm the PMO with evidence is the signal we're hunting for; a polite “interesting, not my problem” after a free sample is a kill signal. If even one agency or studio treats the ledger as a pricing asset, that segment may outrank the product-org wedge entirely — say so in the issue.</p>
+</section>
+
+<section class="section" aria-labelledby="cta2-h">
+  <div class="cta-band">
+    <h2 id="cta2-h">What does your last three estimates' actual history look like?</h2>
+    <p>If you don't know — that's the gap this brief bets on. Three questions in a prefilled GitHub issue; two minutes. Or compare this bet against <a href="compare.html" style="color:#fff;text-decoration:underline">Backmatter and Round Two</a> — the comparison page includes the full scored rubric.</p>
+    <p><a class="btn ghost" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Baserate%20-%20request%20early%20access&amp;labels=validation%2Cidea-3&amp;body=What%20is%20your%20team%27s%20plan-vs-actual%20ratio%20on%20the%20last%20three%20estimates%3F%0AWho%20owns%20planning%20calibration%20today%3F%0AWhere%20would%20you%20use%20this%20first%20%E2%80%94%20planning%20reviews%2C%20client%20commitments%2C%20or%20kick-off%20approvals%3F">Open feedback issue (GitHub, prefilled)</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Part of a research project, not a product. Names are working names; pricing is a hypothesis. <a href="report.html">Report with sources</a> · <a href="index.html">All ideas</a> · <a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

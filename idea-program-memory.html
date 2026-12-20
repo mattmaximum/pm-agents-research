@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Idea brief: Backmatter, a program-memory ledger for engineering and PMO teams — decisions, commitments and assumptions, kept current and queryable.">
+<title>Backmatter — the program memory ledger (idea brief)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-accent="plum">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea brief No. 1 — decision memory · scored 23/30</small></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a aria-current="page" href="idea-program-memory.html">Backmatter</a></li>
+        <li><a href="idea-incident-memory.html">Round Two</a></li>
+        <li><a href="idea-delivery-history.html">Baserate</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="report.html">Full report</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<section class="hero">
+  <p class="kicker">Working name: <strong>Backmatter</strong> · validation brief, not a product · proof-of-concept evidence marked ⌂</p>
+  <h1>Your program has amnesia, and it's hiring people to compensate.</h1>
+  <p class="lede">Six weeks ago the team chose the boring option for good reasons. The sentence survived; the reasons didn't. A new hire — or a VP with a benchmark chart — opens the question again, and the program re-litigates a decision it already paid for. <strong>Backmatter is a ledger of what the team has decided, promised and assumed — assembled from the tools where it happened, kept current by an agent, queryable by anyone.</strong> It exists to end the re-litigation.</p>
+  <p><a class="btn" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Backmatter%20-%20request%20early%20access&amp;labels=validation%2Cidea-1&amp;body=Which%20of%20the%20three%20blind%20spots%20would%20hurt%20most%20for%20your%20team%20(decisions%2Fcommitments%2Fassumptions)%3F%0AHow%20long%20is%20your%20status%20cycle%20today%2C%20and%20who%20chases%20it%3F%0AWhat%20did%20you%20last%20re-decide%20that%20was%20already%20decided%3F">Request early access (opens a prefilled GitHub issue)</a></p>
+  <p class="note" style="margin-top:.6rem">⌂ The three <em>blind spots</em> below — <strong>Re-litigating decided decisions · Chasing status nobody had to give · Re-discovering known risks</strong> — are what this brief treats as the wedge: one narrow ritual, not a suite. Evidence and confidence labels for every factual claim: <a href="report.html">full report</a>.</p>
+</section>
+
+<section class="section" aria-labelledby="prob-h">
+  <h2 id="prob-h">The problem: context evaporates faster than anyone can write it down</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:.2rem">Where program context goes to die</h3>
+      <ul>
+        <li><strong>Chat threads.</strong> The decision happened mid-thread, buried under screenshots. Search finds the message; nobody reads 200 messages to reconstruct a decision.</li>
+        <li><strong>Meetings.</strong> Verbal decisions in standups and design reviews are heard once and never written down. The two most-omitted fields in ad-hoc decision logs are <em>Rationale</em> and <em>Alternatives considered</em> — exactly the parts that stop re-litigation.</li>
+        <li><strong>Trackers.</strong> Jira/Linear tickets record <em>what</em> was done, almost never <em>why</em> it was decided. Fields go stale the day they're set.</li>
+        <li><strong>People's heads.</strong> The person who knew leaves, or simply forgets. Onboarding a new engineer onto a mature system means relearning invisible constraints — “context debt” — from scratch, at human speed.</li>
+      </ul>
+      <p class="note">Practitioners name this in their own words: decisions get re-debated “as if they were new” when the reasoning dies with the document that held it (intermind.com); the cost has a name in one community's vocabulary — <em>alignment debt</em>: teams proceeding under different assumptions about what was decided (Granola blog). Paraphrased, not quoted verbatim — treat as illustrative.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">Why the tools didn't fix it</h3>
+      <p>The missing piece is <em>current</em>, <em>shared</em> state — not a faster chat box. Practitioners already improvise it by hand: one widely-read r/projectmanagement thread describes a PM pasting whole program threads into an LLM each week to reconcile scope, dates and budget changes, and a practitioner survey's representative quote goes further — the wanted unlock was <em>“not to generate the status report, but to help me think through what the status actually means.”</em> (Thread quote is community-sourced and could not be re-verified on 2026-12-20 — Reddit walls off anonymous reads — so the brief never leans on it; the survey quote is re-verifiable, see the <a href="report.html#pains">report's evidence §4</a>.) A tool that maintains the record is different in kind from a chat that consumes it again.</p>
+      <p>Two structural shifts make this newly buildable:</p>
+      <ul>
+        <li><strong>Memory infrastructure commoditized.</strong> Temporal knowledge graphs and agent-memory layers (Zep/Graphiti's bi-temporal facts — expired facts are first-class; Letta's MemFS; Mem0) now exist as plumbing — cheap to build on, and therefore <em>not the moat.</em></li>
+        <li><strong>Buyers moved.</strong> In the 252-respondent TPM survey, ~41% each cite integration friction, security policy and lack of tool access as blockers — but only ~9% cite skepticism about AI itself. Teams aren't anti-AI; they're blocked on tools that <em>keep up with their context</em>, not tools that generate more of it.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-h">
+  <h2 id="how-h">How it works</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:.2rem">1 · Connect the evidence trail</h3>
+      <p>Read-only connectors for Slack/Teams channels, calendar + meeting transcripts, Google Docs/Confluence, and Jira/Linear/GitHub. Nothing to migrate: the point is to keep working where you work, then let the record form underneath it.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">2 · Extract to a program schema</h3>
+      <p>The agent writes to one durable, structured ledger — the <strong>DecisionUnit</strong>: <em>What was decided · Why · Alternatives rejected · Who owns it · Confidence &amp; reversibility · Watch-outs (its commitments and open loops) · Follow-ups (what gets revisited, and by when)</em>. Every row carries per-field citations back to the chat message, transcript or doc it came from. A claim without a source is rejected at write time.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">3 · Keep it current</h3>
+      <p>State transitions are the feature: “<em>Commitment to Legal retracted (Dec 12, #launch-legal); the assumption that Legal had capacity no longer holds</em>.” Temporal knowledge graphs can represent this (bi-temporal facts; facts that expire); none of it reaches a PMO until someone builds the product on top.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">4 · Answer and subscribe</h3>
+      <p>“@pmagent why did we pick Postgres over Dynamo?” → cited answer, seconds later, in Slack or chat — plus digests that <em>change</em> what you'd otherwise miss. On demand only in v1 (no scheduled crawls, which is exactly what the security-minded buyer objects to); weekly recap on request. <strong>Read-only by default:</strong> it does not write into your trackers. The moment the assistant becomes a “decision log” people maintain by hand, you've rebuilt the graveyard in a new font.</p>
+    </div>
+  </div>
+
+  <div class="evidence" style="margin-top:1.3rem">
+    <strong>The memory angle, stated plainly:</strong> memory <em>is</em> the product here — the ledger's value is the record itself (its accuracy, currency and auditability), plus trust. Rival tools can copy the chat window in a sprint; they cannot copy six months of verified team memory, and no incumbent wants to own “what do we collectively believe and why?” as a system of record. Confidence: <em>inferred</em> (buildable pieces verified; product demand unvalidated — see the test plan).
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-h">
+  <h2 id="who-h">Who it's for</h2>
+  <p><strong>Buyer:</strong> Director of Engineering, Head of PMO or VP Eng at a 100–2,000-person engineering org; <strong>champion:</strong> the TPM or program lead who chases updates today and will sponsor a pilot out of discretionary budget, then push to central IT for the security questionnaire (expect SOC 2 Type II, no-training-on-data, private-deployment tier to be gating).</p>
+  <p><strong>Sharpest first segment (by evidence, not intuition):</strong> orgs large enough to have programs too complex for generic tools, small enough that a team can adopt without enterprise sales — the orgs that today hire coordination-headcount to compensate for amnesia.</p>
+</section>
+
+<section class="section" aria-labelledby="alt-h">
+  <h2 id="alt-h">What exists today (and why the space isn't closed)</h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Verified via vendor pages and a competitor sweep on 2026-12-20 (links + access dates in the report). “AI PM cohort” = startups that emerged around the same thesis; treat their existence as proof the wedge exists, and their crowding as a warning that positioning must be sharper than “AI program manager.”</caption>
+    <thead><tr><th scope="col">Adjacent today</th><th scope="col">What they actually sell</th><th scope="col">Why it's not this</th></tr></thead>
+    <tbody>
+      <tr><td>Atlassian Rovo (inside every paid Jira/Confluence plan)</td><td>Bundled AI chat/search + “Teamwork Graph” context layer; org-pooled credits (25/70/150 per user/mo by tier), usage-based billing since Dec 2026; third-party agents (Claude, Cursor, Copilot) can plug in</td><td>Chat/search + connectors over a graph it controls. It doesn't maintain a cross-tool ledger of commitments and decisions <em>for the program team</em> as a system of record — and its pricing is a counter-thesis worth testing, not a dead end</td></tr>
+      <tr><td>Unblocked (getunblocked.com)</td><td>“Context layer for agentic software development”; answers “why did we decide X” with citations across code, docs, conversations</td><td>Closest architectural neighbour — aimed at developer-tooling and AI-agent buyers, not the program/PMO chair. Same proof: “evidence and trust” can be the wedge</td></tr>
+      <tr><td>2026 AI-PM cohort — Luna AI (exec rollups over Jira/Slack), Empwr (enterprise cross-functional programs, knowledge graph of decisions/risks), Strova (standup-bot → team dashboard), Coworked Harmony ($1.8M raised; coordination/follow-through admin for enterprise PMOs), BotPM (PMBOK-style autonomy), Lotse (tool-consolidating PM agent)</td><td>“AI program manager” flavors: summaries, risk surfacing, coordination admin, standup automation</td><td>All chase the <em>output</em> (rollups, reports) or the <em>chat</em> surface. None keeps a cited, trusted ledger of what the team decided and promised. Crowded lane ⇒ differentiate on memory-as-record, not “another AI PM chat”</td></tr>
+      <tr><td>Glean / Dust / Onyx</td><td>Horizontal enterprise search and agent platforms over company knowledge</td><td>Generalists with connectors. The buyer's ceiling — “verification burden is real” — argues for a specialist that cites, expires and reconciles facts, not one more search box</td></tr>
+      <tr><td>Granola / Otter / Fireflies</td><td>Meeting capture (and Granola's playbook nudges decision logging)</td><td>Capture without state; no state → no answer to “what changed since Thursday”</td></tr>
+      <tr><td>Notion AI / Confluence AI</td><td>Assistants over a human-maintained wiki</td><td>Still requires a human to write every fact first; decay is the default</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-h">
+  <h2 id="faq-h">Objections the front line will raise</h2>
+  <div class="grid2">
+    <details class="card" open><summary><strong>“Slack AI / Glean already search everything.”</strong></summary><p>Search answers what you find; the ledger answers what you'd miss. It maintains a <em>model</em> (claims, owners, confidence, decay), flags retractions and duplicates, and cites per field. Glean-class tools stop at “retrieve and summarize.” The demo to beat is “what changed since I was last in this program?” — search can't generate that sentence honestly.</p></details>
+    <details class="card"><summary><strong>“Another bot, more noise” is the #1 stated fear.</strong></summary><p>Designed against: on-demand answers and digests-on-request instead of a stream of pings; the weekly recap replaces effort rather than adding to it. “Bot fatigue” is why bot-native competitors (Copilot Chat) stay optional in practice.</p></details>
+    <details class="card"><summary><strong>“If I can't trust it, why would I adopt it?”</strong></summary><p>Trust is the make-or-break feature — in the 252-PM survey, ~50% cite hallucination/factual-error worry and ~45% already pay a “verification tax” reviewing AI output every day. That's why every fact is cited to a source that can be opened, writes are draft-first and read-only, and the audit trail is the demo.</p></details>
+    <details class="card"><summary><strong>“Chat-on-data isn't new. Why now?”</strong></summary><p class="note">Three things just became possible/affordable: (1) temporal knowledge graphs that treat expired facts as first-class (Zep/Graphiti); (2) MCP — the connector protocol both Rovo and Slack now speak — turns “integrate with everything” from roadmap to configuration; (3) buyers already pay for per-seat AI: Rovo lands <em>inside</em> Jira/Confluence subscriptions with included credits and pay-per-use overage (list pricing, checked 2026-12-20). The wedge is the team that treats the PM layer as work.</p></details>
+    <details class="card"><summary><strong>“This sounds like something a consulting firm could do.”</strong></summary><p>It is — as a one-off audit, and that's the demand signal: services firms sell decision-debt audits precisely because teams don't buy documentation projects until they've been burned. A tool is what exists on the other side of the audit.</p></details>
+    <details class="card"><summary><strong>“We'd have to trust it with confidential chat history.”</strong></summary><p>True, and treated as design-center: read-only scopes, per-tool allowlists, retention windows, zero retention on prompts/outputs, per-program spaces (Unblocked and the newer entrants already advertise these — it's table stakes for this buyer). Where trust is highest-pain but budgets are richest (regulated industries, defense-adjacent), expect longer evaluation cycles — and note that this idea's <em>champion</em> (the TPM) is usually not the budget holder at large enterprises: that's a distribution problem, not a demand one.</p></details>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="price-h">
+  <h2 id="price-h">Pricing hypothesis <span class="chip">hypothesis — not validated</span></h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Flat team pricing, not credits: the buyer reads credits as a meter running against adoption. (Credit-metered AI — Atlassian's own model since Dec 2026 — is the counter-thesis; test both arms in any pilot.)</caption>
+    <thead><tr><th scope="col">Hypothesis</th><th scope="col">Sketch</th><th scope="col">Why</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Team / Program</strong></td><td>from <strong>$99/mo flat</strong> (up to 8 seats) + ~$15/extra seat</td><td>Undercuts per-seat AI stacking (Asana's Advanced tier with AI included lists at $24.99/user/mo + $0.50–0.60 AI-request overage; ClickUp sells pooled AI-credit packs, ~$10/10K — list prices checked 2026-12-20); cheap against the labor it replaces (one PM-day per program-month)</td></tr>
+      <tr><td><strong>Department</strong></td><td><strong>$349/mo</strong>, unlimited seats under one workspace; audit-ready exports, data-residency + retention controls</td><td>The PMO-rollup tier: program count scales before headcount does; caps total spend below the “call procurement” threshold for a 100-person team</td></tr>
+      <tr><td><strong>Pilot</strong></td><td><strong>$99 · 1 program · 30 days</strong>, success criteria chosen in advance</td><td>Cheap enough for one TPM's credit card, serious enough to be a real pilot — matches how teams buy AI add-ons</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">The ceiling sits in this price band: the big suites bundle AI into seats (Rovo lands inside every paid Jira/Confluence plan from Standard up, with org-pooled credits of 25/70/150 per user/month and pay-per-use overage; Asana from Starter). A $99+ flat team price undercuts per-seat stacking <em>only if</em> the ledger is read every day — which is why the MVP cuts everything that isn't the ledger.</p>
+</section>
+
+<section class="section" aria-labelledby="mvp-h">
+  <h2 id="mvp-h">What the MVP cuts (and what it keeps)</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:.2rem">Cut</h3><ul><li>Auto-actions: no writing to Jira/Linear/Slack (v1 is read + answer + digest only)</li><li>Dashboard theater (health-score dials; feeds nobody reads)</li><li>Auto-scoring of people; no individual productivity scores — the credibility risk (and legal smell) is worse than the payoff, as the Strova-style dashboards show when they're aimed at managers</li><li>Company-wide crawl on day one; start with named programs (3–12 channels + 40 docs) so relevance is provable</li></ul></div>
+    <div class="card"><h3 style="margin-top:.2rem">Keep</h3><ul><li>Source-cited facts only; no uncited writes</li><li>Retractions/duplicates (“legal changed the assumption”) and confidence labels as first-class writes</li><li>Digest-on-request that <em>changes behaviour</em>: re-flag stale assumptions, near-duplicate risks, expiring commitments</li><li>Team space + sharing links; per-program scopes; export for audit</li><li>Answering the four questions the buyer actually pays for: <em>What changed since… · Who knows about… · What did we decide about… · What's stale or re-decided?</em></li></ul></div>
+  </div>
+  <p class="evidence"><strong>How we'd know the demand is real (cheapest honest test):</strong> 10–15 interviews with TPM/PMO leads about the specific ritual “what did you last re-decide that was already decided?”; seed 5–8 teams via one Substack/LinkedIn post + the r/projectmanagement crowd; instrument the ledger's write/lookup counts from day one — <em>if nobody queries the ledger for two weeks, the demand was theater.</em> A decision-debt audit as a paid wedge-service doubles as pricing research and needs no product.</p>
+</section>
+
+<section class="section" aria-labelledby="cta2-h">
+  <div class="cta-band">
+    <h2 id="cta2-h">Run the four-week demand test from your side</h2>
+    <p>If you'd pay for this without a six-month procurement, or you've burned once (or three times) by lost decision context: open a prefilled issue, three questions, two minutes. Or read the <a href="compare.html" style="color:#fff;text-decoration:underline">comparison against Round Two and Baserate</a> / the <a href="report.html" style="color:#fff;text-decoration:underline">full report</a>.</p>
+    <p><a class="btn ghost" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Backmatter%20-%20request%20early%20access&amp;labels=validation%2Cidea-1&amp;body=Which%20of%20the%20three%20blind%20spots%20would%20hurt%20most%20for%20your%20team%20(decisions%2Fcommitments%2Fassumptions)%3F%0AHow%20long%20is%20your%20status%20cycle%20today%2C%20and%20who%20chases%20it%3F%0AWhat%20did%20you%20last%20re-decide%20that%20was%20already%20decided%3F">Open feedback issue (GitHub, prefilled)</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Part of a research project, not a product. Names are working names; pricing is a hypothesis. <a href="report.html">Report with sources</a> · <a href="index.html">All ideas</a> · <a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research and validation pages: where AI agents with persistent memory could fit in technical program management, PMO work, and engineering teams. Ideas, evidence, comparison, report.">
+<title>Program agents with memory — idea briefs (research project)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea briefs · research project · Dec 2026</small></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a aria-current="page" href="index.html">Start</a></li>
+        <li><a href="idea-program-memory.html">Backmatter</a></li>
+        <li><a href="idea-incident-memory.html">Round Two</a></li>
+        <li><a href="idea-delivery-history.html">Baserate</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="report.html">Full report</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<section class="hero">
+  <p class="kicker">Research &amp; validation pages — not products</p>
+  <h1>Program work is a memory problem wearing a coordination costume.</h1>
+  <p class="lede">Most program failure is not a tooling gap — it is teams relitigating decisions nobody recorded, chasing updates nobody had to give, and shipping the same risk twice because the person who caught it last time left. This site collects a research project about one question: <strong>can AI agents that remember — and remember <em>for</em> the team — be a durable product category for engineering and PMO teams, and which three shapes of it are strongest?</strong></p>
+  <p class="note"><strong>What this site is:</strong> an evidence trail and three idea briefs, written as validation pages for an idea the author is exploring, not a company or a product line. Every product name here is a working name. Every price is a hypothesis. The <a href="report.html">full report</a> marks each claim as evidenced, inferred, or guess, with sources.</p>
+</section>
+
+<section class="section" aria-labelledby="space-h">
+  <h2 id="space-h">The problem space, in two kinds of memory</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:.2rem">1 · Agent memory</h3>
+      <p>An AI assistant that does not start cold every session: it remembers decisions, commitments, stakeholders and risks across weeks of a program. The enabling layer here (vector stores, temporal knowledge graphs, agent runtimes like Mem0, Zep, Letta/MemFS) is commoditizing fast — <em>the layer itself is not a business; what sits on top of it might be.</em></p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">2 · Program memory</h3>
+      <p>The team's institutional record — <em>why we decided X, what we promised whom, what happened the last time we did this</em> — kept current and queryable instead of rotting in chat threads, doc drafts and one person's head. Practitioners already describe this gap directly; see the <a href="report.html#pains">evidence section of the report</a>.</p>
+    </div>
+  </div>
+
+  <div class="evidence" style="margin-top:1.4rem">
+    <strong>Why "memory" is the right axis.</strong> A 252-respondent practitioner survey (TPMs, program managers and engineering program leads, collected Jan 2025–Feb 2026) found the top blockers to AI use are <em>organizational</em> — integration friction, security policy and tool access each cited by ~41% — while only ~9% cite cultural skepticism. It also found 70% of TPMs already save 2+ hours a week with AI, and that the highest-value use cases cluster where context, not typing, is the bottleneck. The ceiling buyers describe is not "write it faster"; it is <em>"know what the last six weeks meant."</em>
+    <span class="src">Source: AI for TPMs, “State of AI for TPMs” survey, aifortpms.substack.com, accessed 2026-12-20. Self-selected sample — treat percentages as directional.</span>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ideas-h">
+  <h2 id="ideas-h">Three candidate products</h2>
+  <p class="note" style="margin-bottom:1.2rem">Scored on a six-factor rubric (pain, willingness-to-pay, differentiation, adoption ease, build effort, defensibility — 5 pts each, max 30) before writing any copy. Numbers are the author's judgment calls, not survey data. Each idea targets a different buyer, a different ritual, and a different kind of memory — deliberately not three flavors of "AI chat for PMs."</p>
+
+  <div class="grid2">
+    <article class="card">
+      <p class="chip">Decision memory · highest total score, 23/30</p>
+      <h3 style="margin:.7rem 0 .4rem">Backmatter — the program memory ledger</h3>
+      <p>Continuously assembles what a program has decided, promised and assumed — from chat, docs, trackers and meeting artifacts — and keeps it current, cited and queryable. “Why did we decide that?” answered in seconds, with the meeting link, six weeks later, for whoever asks.</p>
+      <p><a class="btn ghost" href="idea-program-memory.html">Read the idea brief →</a></p>
+    </article>
+    <article class="card">
+      <p class="chip">Failure memory · 21/30</p>
+      <h3 style="margin:.7rem 0 .4rem">Round Two — incident follow-through</h3>
+      <p>After a postmortem signs off, the work is not over: it is where amnesia usually begins. Round Two tracks every corrective action to closure, notices when new work or a new incident resembles an old one, and turns the org's failure history into a live guardrail instead of a graveyard of closed tickets.</p>
+      <p><a class="btn ghost" href="idea-incident-memory.html">Read the idea brief →</a></p>
+    </article>
+    <article class="card">
+      <p class="chip">Outcome memory · 21/30</p>
+      <h3 style="margin:.7rem 0 .4rem">Baserate — your delivery track record</h3>
+      <p>What actually happens when this team says “two weeks.” Every past estimate, its basis and its actual outcome become queryable planning intelligence: reference-class calibration at planning time instead of vibes — and no productivity scoreboarding, ever.</p>
+      <p><a class="btn ghost" href="idea-delivery-history.html">Read the idea brief →</a></p>
+    </article>
+    <article class="card">
+      <p class="chip">The shortlist at a glance</p>
+      <h3 style="margin:.7rem 0 .4rem">Side by side</h3>
+      <p>The three ideas differ in buyer, surface and moat — which also means they differ in risk. A side-by-side comparison (including the “why not #3 first” logic) lives on one page.</p>
+      <p><a class="btn ghost" href="compare.html">Compare the three →</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="method-h">
+  <h2 id="method-h">How the top three were chosen</h2>
+  <ol class="prose">
+    <li><strong>Collect real pains, in real voices.</strong> Practitioner surveys, forum threads, tool reviews and vendor documentation were mined for what program teams actually do all day — status chasing, dependency wrangling, decision drift, unclosed incident actions. Quotes are paraphrased tightly and sourced; anything that could not be traced back to a source was cut.</li>
+    <li><strong>Check what already exists, now, not last year.</strong> Atlassian Rovo, Asana AI, monday, ClickUp, Linear, and a fast-moving cohort of “AI program manager” startups (Luna, Empwr, Strova, Unblocked…) were all treated as the competition to beat, not as empty space.</li>
+    <li><strong>Filter by buyer.</strong> A pain only matters if a team lead, director of engineering or head of PMO would pay for it without a six-month security review. Ideas whose only plausible buyer was a large sales-led enterprise were cut or flagged.</li>
+    <li><strong>Score against a fixed rubric</strong> (six factors, defined before scoring), then pick three that are structurally different from each other.</li>
+  </ol>
+  <p class="note">Full method, the long list of ~14 scored ideas, pricing hypotheses and the cheap demand-test plan are in the <a href="report.html">report</a>.</p>
+</section>
+
+<section class="section" aria-labelledby="cta-h">
+  <div class="cta-band" id="cta">
+    <h2 id="cta-h">If one of these earned your attention…</h2>
+    <p>This is a validation site: the honest next step is a conversation, not a signup page with fake buttons. Each idea page ends with a “Request early access” link that opens a pre-filled issue on the project’s GitHub repo — that lands as direct demand evidence with the author, not a mailing list. <a href="https://github.com/mattmaximum/pm-agents-research" style="color:#fff;text-decoration:underline">The repo</a> says the same thing in its README.</p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Research compiled Dec 20, 2026 · one author + delegated web research · static site, no tracking, no cookies, system fonts only.<br>
+    Sources, scores and confidence labels: <a href="report.html">REPORT.md / report page</a> · code &amp; notes: <a href="https://github.com/mattmaximum/pm-agents-research">github.com/mattmaximum/pm-agents-research</a></p>
+  </div>
+</footer>
+</body>
+</html>

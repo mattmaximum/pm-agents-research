@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Idea brief: Round Two, postmortem follow-through with recurrence memory for engineering teams — corrective actions chased to closure, incidents that rhyme flagged early.">
+<title>Round Two — postmortem follow-through with recurrence memory (idea brief)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-accent="rust">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea brief No. 2 — failure memory · scored 21/30</small></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="idea-program-memory.html">Backmatter</a></li>
+        <li><a aria-current="page" href="idea-incident-memory.html">Round Two</a></li>
+        <li><a href="idea-delivery-history.html">Baserate</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="report.html">Full report</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<section class="hero">
+  <p class="kicker">Working name: <strong>Round Two</strong> · validation brief, not a product</p>
+  <h1>The postmortem worked. That's what's wrong with it.</h1>
+  <p class="lede">Most engineering orgs already write postmortems. The report gets written, the action items get created, people nod — and six months later the same failure mode comes back, quoting the same action item in its own timeline. <strong>Round Two is the layer that lives on the other side of the apology: it tracks every corrective action to actual closure, notices when new work or a new incident rhymes with an old one, and makes the org's failure history a live guardrail.</strong></p>
+  <p><a class="btn" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Round%20Two%20-%20request%20early%20access&amp;labels=validation%2Cidea-2&amp;body=How%20many%20postmortem%20action%20items%20from%20your%20last%20quarter%20are%20actually%20closed%3F%0AWhen%20did%20a%20failure%20mode%20lastly%20recur%20after%20being%20fixed%20once%3F%0AWho%20owns%20action-item%20closure%20on%20your%20team%20today%3F">Request early access (opens a prefilled GitHub issue)</a></p>
+  <p class="note" style="margin-top:.6rem">Why the name: <em>round two</em> is what an unlearned lesson gets. Evidence and confidence labels for every claim: <a href="report.html">full report</a>.</p>
+</section>
+
+<section class="section" aria-labelledby="prob-h">
+  <h2 id="prob-h">The problem: the action-item graveyard (and the recurrence it hides)</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:.2rem">Write-once memory</h3>
+      <p>Incident tooling's own 2026 buyer-guide says the quiet part: start-ups <em>“waste 60–90 minutes per incident reconstructing timelines”</em> from scattered chat and dashboards, and follow-ups written into <em>“static documents are often forgotten, meaning valuable lessons fail to translate into action items that actually get completed.”</em> That's a vendor describing its own category's graveyard — write-once memory that decays. (Paraphrase + quoted fragment, verified 2026-12-20; note the vendor's conflict of interest.)</p>
+      <p>The graveyard has no owner. Status chasing, decision re-litigation and dependency rediscovery never stop because nobody is <em>in charge of memory</em> — which is exactly the argument for automated memory (PMI's practitioner literature and the AI-for-TPMs survey both land on this; see the <a href="report.html#pains">evidence section</a>).</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:.2rem">Recurrence: the same failure, with fresh faces</h3>
+      <p>The expensive failure isn't the first incident; it's the second one of the same kind. Its precursors sit scattered: a resolved-but-rotting issue, a half-done migration, a code area that “learned a lesson” two teams ago. Human memory of those precursors decays on the same schedule as staff turnover.</p>
+      <p class="note">Cross-family evidence for the general pattern (unclosed remediation causing recurrence) is <em>anecdotal</em> in public sources — we mark it as such rather than inflating it: it is exactly the gap the demand-test interviews are designed to confirm or kill (see §7 of the <a href="report.html">report</a>).</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-h">
+  <h2 id="how-h">How it works</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:.2rem">1 · Read where incidents live</h3><p>Connectors for the toolchain you already run — incident.io / FireHydrate / Rootly / PagerDuty for incident records, Jira/Linear/GitHub for action tickets, Slack/Teams for the thread that proves whether anything moved. Postmortems that never became tickets are <em>especially</em> valuable input, not an integration failure.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">2 · Extract commitments, with owners and dates</h3><p>Every postmortem's corrective actions become tracked objects: owner, due date, verification criteria, and — critically — what would <em>count as evidence</em> that the fix exists in the world (config flag off, migration merged, test added, on-call runbook changed).</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">3 · Chase until evidence, not until close</h3><p>Weekly chase digest: unclosed actions at risk; actions whose <em>evidence</em> went stale (the flag came back on); new incidents and risk signals that rhyme with an open action. Close = evidence-backed, or nobody closes it.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">4 · Recurrence matching at incident time</h3><p>The two moments that matter: (a) a new incident starts and Round Two flags the earlier incident it resembles and the unclosed action that covers it; (b) someone files a feature/refactor touching a decayed-risk area and gets one quiet line: <em>this is what bit us last time — and here's the proof, with dates.</em> The weekly digest exists on request, because digest-storms are a stated fear, not a feature.</p></div>
+  </div>
+  <div class="evidence" style="margin-top:1.3rem">
+    <strong>The memory angle, stated plainly:</strong> memory here is <em>failure memory</em> — not a shared chat log but a structured record of what broke, what was promised about it, and whether the promise kept. The compounding asset is the recurrence index: it gets more valuable with every closed postmortem and more replaceable-with-nothing the longer it's used. A rival can copy “timeline auto-capture” (incident.io already sells it); copying two years of your verified failure history isn't a feature request, it's a relocation.
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-h">
+  <h2 id="who-h">Who it's for</h2>
+  <p><strong>Buyer:</strong> Director of Engineering / VP Eng / SRE lead at orgs that already treat incidents seriously — 200+ engineer platforms, fintech and health-tech with audit obligations, or any org whose incident review docs say “action items” more than twice a quarter. <strong>Second buyer:</strong> the platform/SRE team that owns reliability budgets and watches follow-through die on a spreadsheet today.</p>
+  <p><strong>Buyer caveat, stated honestly (same test as every idea here):</strong> this one is <em>strongest</em> where incident tooling spend already exists — orgs that would add it as a 26th team-tool are rare; orgs that treat reliability as a purchase category are not, and the pricing hypothesis below reflects the second group. A team with no incident process wants consulting first; that's the audit wedge in the report, §7.</p>
+</section>
+
+<section class="section" aria-labelledby="alt-h">
+  <h2 id="alt-h">What exists today (and why the space isn't closed)</h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Competitor set verified 2026-12-20 (vendor sites/G2 + delegated sweep; links in the report).</caption>
+    <thead><tr><th scope="col">Adjacent today</th><th scope="col">What they actually sell</th><th scope="col">Why it's not this</th></tr></thead>
+    <tbody>
+      <tr><td>incident.io (incl. AI-drafted postmortems, $25/user/mo listed in its own 2026 guide)</td><td>Incident response on chat: alerts → timeline → AI-drafted postmortem → “automatic to-do assignment”</td><td>Sells <em>incident response</em>; the to-do list dies in the same graveyard its own guide describes — no cross-incident recurrence memory, no post-incident decay tracking</td></tr>
+      <tr><td>FireHydrate / Rootly</td><td>Incident management + learning (“from incident to insight”)</td><td>Same center of gravity (during-the-fire); the long, boring <em>after</em> — weeks of chase and cross-incident rhyme — is the gap</td></tr>
+      <tr><td>Jira/Asana/monday (and their AI drafting)</td><td>Task + workflow platforms that incident processes bolt onto</td><td>Tasks can live forever here; nothing knows that “retry budget raised to 10s” rhymes with SEV-2#41</td></tr>
+      <tr><td>Opsguide-style reliability consultancies (human ops-maturity audits)</td><td>Human reliability audits (consultancies that audit ops maturity, incl. checking whether past action items were ever closed — treat wording as illustrative, not quoted from them)</td><td>The consulting wedge — proves demand exists and doubles as this idea's cheap validation route (§7)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note"><strong>Read this section twice:</strong> incident.io's pricing page <em>lists</em> AI-drafted postmortems and auto action-item creation. The thesis must survive the objection “they'll cross the line in a quarter” — see Objections, and the deeper red-team in the report's §6 (it's why this ranks second, not first).</p>
+</section>
+
+<section class="section" aria-labelledby="faq-h">
+  <h2 id="faq-h">Objections the front line will raise</h2>
+  <div class="grid2">
+    <details class="card" open><summary><strong>“Action tracking already exists in five tools.”</strong></summary><p>Right — tracking, not <em>memory</em>. The difference is recurrence and decay: knowing which old lessons a new incident re-runs, and which “closed” fixes have quietly come un-done. That only exists as a product if the system keeps a model of your failure history, with citation.</p></details>
+    <details class="card"><summary><strong>“Postmortem culture wants coaching, not bot policing.”</strong></summary><p>Real risk: an audit tool that reads like surveillance gets strangled by the same social pressure that starves more-punitive measurement tools (public evidence thin — we flag it as inferred, not fact). Design answer: Round Two is honest about what humans forget and refuses to pretend a closed ticket means a fixed system.</p></details>
+    <details class="card"><summary><strong>“Incident volume is down — do we even have a problem?”</strong></summary><p>Fewer, better-run incidents is precisely when scattered memory matters most: the org's history of failures now lives in docs and one architect's head, and the next platform hire or security audit goes hunting for it. The value proposition shifts from “fewer fires” to “the org remembers what fire felt like.” If that story can't get budget in a quiet quarter, this idea dies of reach, not demand — which is what §7's interview script tests.</p></details>
+    <details class="card"><summary><strong>“Another bot pinging me about old tickets = noise.”</strong></summary><p>Designed against with one hard rule: <em>evidence or silence.</em> Every digest line is a claim with a link and a falsifiable test behind it; no confidence-less nudges. A chase that pings until it finds proof the fix died is useful; a bot that guesses gets muted by Friday.</p></details>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="price-h">
+  <h2 id="price-h">Pricing hypothesis <span class="chip">hypothesis — not validated</span></h2>
+  <div class="table-scroll">
+  <table class="spec">
+    <caption>Two reasons to try per-seat here (unlike Backmatter): the buyer already price-shops in $/user/mo (the $25 anchor from incident.io's own guide; Rootly/FireHydrate list similar team tiers), and memory value scales with engineer count, not only incident count.</caption>
+    <thead><tr><th scope="col">Hypothesis</th><th scope="col">Sketch</th><th scope="col">Why</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Team</strong></td><td><strong>$29/user/mo</strong> flat-memory tier (cap 15 seats, monthly)</td><td>Matches the incumbent anchor while the product has one surface (chat + tracker + incident tools) instead of a console to live in</td></tr>
+      <tr><td><strong>Program</strong></td><td><strong>+ $149/mo</strong> — recurrence graph + cross-incident search + audit export</td><td>Compliance and audit buyers get a reason to upgrade; the report page becomes an artifact an auditor wants</td></tr>
+      <tr><td><strong>Pilot</strong></td><td><strong>$199 · 30 days</strong>, one org, success criteria named up front (e.g., “3 × recurrence-avoided and one live re-opened risk”)</td><td>Replaces “pay for one human audit” — the natural wedge service (§7) with a product subscription</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Counter-thesis worth testing: flat per-org pricing (like Backmatter's) — if teams resist “per-seat again,” per-org undercuts the incumbents' seat math and the Rovo-style credit meter at once. Run both arms in the pilot.</p>
+</section>
+
+<section class="section" aria-labelledby="mvp-h">
+  <h2 id="mvp-h">What the MVP cuts (and what it keeps)</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:.2rem">Cut</h3><ul><li>Alerting/on-call paging (on-call rotation &amp; paging stay with incumbents by design)</li><li>Timeline auto-capture during incidents (incumbents own this; integrate instead)</li><li>Severity classification and MTTx dashboards</li><li>Anything that smells like individual scoring; this idea dies if it turns into performance telemetry</li></ul></div>
+    <div class="card"><h3 style="margin-top:.2rem">Keep</h3><ul><li>Action extraction with owner + due date + <em>falsifiable verification criterion</em></li><li>Chase-to-evidence (closed means proven, with artifacts)</li><li>Cross-incident recurrence matching (the moat feature; ship dark if accuracy needs a quarter)</li><li>Decay detection (fixes that quietly reverted: flags back on, migrations rolled back)</li><li>Read-only connectors; one honest source per claim</li></ul></div>
+  </div>
+  <p class="evidence"><strong>How we'd know the demand is real (cheapest honest test):</strong> the <a href="report.html">report's §7</a> runs this idea's version: offer 5–8 orgs a paid two-week <em>action-item graveyard audit</em> (a human runs the script on their last 20 postmortems: how many items open / proven / decayed / duplicated), priced cheap ($500–1,500, enough to be awkward to refuse) with the findings as the deliverable. Three “yes” means demand; polite disinterest means this brief was wrong — which is also a result. Recruit where SRE leaders actually read: /r/SRE and its ops-consultancy orbit (SRE leaders' reading habits skew to ops-maturity guides over marketplaces).</p>
+</section>
+
+<section class="section" aria-labelledby="cta2-h">
+  <div class="cta-band">
+    <h2 id="cta2-h">Know a team that got hit twice by the same thing?</h2>
+    <p>If your action items live in a graveyard nobody waters — or you'd rather not wait until the audit to find out they're dead: open a prefilled issue (three questions, two minutes). Or read the <a href="compare.html" style="color:#fff;text-decoration:underline">comparison against the other two ideas</a>.</p>
+    <p><a class="btn ghost" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Round%20Two%20-%20request%20early%20access&amp;labels=validation%2Cidea-2&amp;body=How%20many%20postmortem%20action%20items%20from%20your%20last%20quarter%20are%20actually%20closed%3F%0AWhen%20did%20a%20failure%20mode%20lastly%20recur%20after%20being%20fixed%20once%3F%0AWho%20owns%20action-item%20closure%20on%20your%20team%20today%3F">Open feedback issue (GitHub, prefilled)</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Part of a research project, not a product. Names are working names; pricing is a hypothesis. <a href="report.html">Report with sources</a> · <a href="index.html">All ideas</a> · <a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
