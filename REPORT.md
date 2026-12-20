@@ -183,3 +183,15 @@ The useful question for an entrant is not "who competes with what" but **where d
 
 **Seeding rule (learned the hard way this week):** trust lives where people debate process, not where logos are cheap. r/projectmanagement (PM-to-PM credibility), ops-consultancy orbits and the PM-for-hire marketplaces (they *are* the buying committee of one), the AI-for-TPMs and PM-leadership newsletters, r/ExperiencedDevs only as a secondary channel — its "one engineer + ChatGPT = ten" mood is the *opposite* of a "one more bot" pitch, and this project's own weakest evidence chain (the non-re-verifiable forum quotes, §2/§4) came from mining threads there.
 
+
+## 10. Secrets & PII check (added during the run, 2026-12-20)
+
+**What was checked.** A scan of everything that could reach GitHub, run on 2026-12-20: (a) every text file in the working tree — the 14 published files (`README.md`, `REPORT.md`, `report.html`, the four idea pages, `compare.html`, `index.html`, `assets/style.css`, `scripts/`, the deploy workflow) **and** the gitignored `notes/` research layer; (b) all 95 blobs in git history. Pattern classes: credential shapes (GitHub/AWS/OpenAI/Slack/Discord-style tokens, `x-api-key` / `Bearer` / `token=` / `password=` pairs, private-key blocks), emails, private/LAN IP addresses, pseudonymous forum handles (`u/…`), long hex/base64 runs, and machine-local absolute paths.
+
+**Findings and handling.**
+- No credentials, private IPs, or personal emails anywhere — in the published layer or the gitignored research notes, current tree or history.
+- The only PII-adjacent items found: two pseudonymous Reddit-style handles and three public forum-thread URLs, all in `README.md`'s known-gaps list, attached to quotes flagged as non-load-bearing. The handles were removed on 2026-12-20 and the sentence rewritten to name no handles; the thread URLs remain only in the gitignored `notes/` layer, which is excluded from the repo by `.gitignore` and was never committed.
+- The deploy workflow carries no secrets (permissions: `contents: read` + `id-token: write`; plain Pages deploy).
+- No personal names, emails, or private data in any tracked file.
+
+**Limits.** This is pattern-matching, not proof: shape-based scans catch conventional credential formats, not exotic or fragmented ones. And the illustrative quotes' non-load-bearing status is unchanged by this check — they were already flagged in §2/§4.
