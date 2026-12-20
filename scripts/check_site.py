@@ -14,14 +14,37 @@ for p in pages:
     for href in re.findall(r'href="([^"]+)"|src="([^"]+)"', t):
         h = href[0] or href[1]
         if h.startswith(('http://', 'https://', '#', 'mailto:')):
+            if h.startswith('#') and len(h) > 1:
+                if f'id="{h[1:]}"' not in t and f"id=\'{h[1:]}\'" not in t:
+                    bad.append(f'{p.name}: anchor target missing -> {h}')
+            elif h.startswith('http'):
+                from urllib.parse import urldefrag, urlparse
+                host = urldefrag(h).url
+                if not any(d in host for d in ('github.com/mattmaximum/pm-agents-research',
+                                               'aifortpms.substack.com', 'zenhub.com',
+                                               'getunblocked.com', 'stilla.dev', 'em-tools.io',
+                                               'pmsynapse.com', 'sugarbug.ai', 'inc.com', 'pmi.org',
+                                               'intermind.substack.com', 'granola.ca', 'specroot.com',
+                                               'forasoft.com', 'agilesoftio.com', 'cynefin.community',
+                                               'factmaven.com', 'infotech.com', 'leanwiki.io',
+                                               'linkedin.com', 'reddit.com', 'getmaxwell.com',
+                                               'agures.github.io', 'medium.com')):
+                    bad.append(f'{p.name}: untracked external URL -> {h}')
+            else:
+                target = (p.parent / h.split('#')[0]).resolve()
+                if not target.exists():
+                    bad.append(f'{p.name}: broken -> {h}')
             continue
-        target = (p.parent / h.split('#')[0]).resolve()
-        if not target.exists():
-            bad.append(f'{p.name}: broken -> {h}')
     for h in re.findall(r'href="(https?://[^"]+)"', t):
         if 'github.com/mattmaximum/pm-agents-research' not in h:
             bad.append(f'{p.name}: external URL kept: {h}')
-print('BROKEN/UNTRACED LINKS:', bad if bad else 'none')
+if bad:
+    print('BROKEN/UNTRACED LINKS:'); [print('  -', b) for b in bad]
+else:
+    print('BROKEN/UNTRACED LINKS: none')
+if '--fast' in __import__('sys').argv:
+    print('render skipped (--fast)')
+    __import__('sys').exit(1 if bad else 0)
 
 # --- Playwright render check ---
 try:

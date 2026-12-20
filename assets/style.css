@@ -153,3 +153,36 @@ blockquote { margin: 1.2rem 0; padding: .2em 1.2em; border-left: 3px solid var(-
   .compare dt { margin-top: .8rem; }
   .spec { font-size: .92rem; }
 }
+
+/* ---------- pagebar (mobile jump-to bar) ---------- */
+.pagebar { display: none; }
+
+@media (max-width: 63.9rem) {
+  .pagebar {
+    display: block;
+    position: sticky; top: 0; z-index: 20;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    padding: .5rem 0 .45rem;
+  }
+  .pagebar .wrap { display: flex; flex-wrap: wrap; gap: .3rem .55rem; }
+  .pagebar a {
+    color: var(--accent-ink); text-decoration: none;
+    font: 600 .64rem/1.5 var(--mono); letter-spacing: .06em;
+    text-transform: uppercase; white-space: nowrap;
+  }
+  .pagebar a:hover, .pagebar a:focus { text-decoration: underline; }
+}
+
+/* ---------- v2: auto-dark + focus (2026-12-20) ---------- */
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark;
+    --paper: #171310; --card: #211c16; --paper-2: #1c1813;
+    --ink: #ece7dc; --ink-soft: #b5ab97; --line: #3a3226;
+    --accent: #7f9fd0; --accent-ink: #9db4dc; --accent-paper: #241f18; }
+  body[data-accent="plum"] { --accent:#a878c2; --accent-ink:#c9a3dd; --accent-paper:#2e2334; }
+  body[data-accent="rust"] { --accent:#c46a52; --accent-ink:#d98968; --accent-paper:#33201a; }
+  body[data-accent="teal"] { --accent:#3fa08d; --accent-ink:#5cbfae; --accent-paper:#152e27; }
+}
