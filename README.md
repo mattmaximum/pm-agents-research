@@ -11,7 +11,7 @@ A one-researcher-and-one-agent research project, compiled Dec 20, 2026, answerin
 - `idea-delivery-history.html` — **Baserate**, the team's delivery track record (estimate-vs-actual memory).
 - `idea-dependency-broker.html` — **The Dependency Broker** (shadow brief, 21/30): cross-team promise memory. It scored with the shortlist but stayed a *shadow* — its ledger overlaps Backmatter's, so it reads as that idea's replacement, not a fourth product.
 - `compare.html` — the ideas side by side, with the scoring rubric and the reasoning a skeptic should push back on.
-- `report.html` / `REPORT.md` — the full report: landscape, pain evidence, the 25-idea long list, deep dives, the one-week validation plan, assumptions/decisions, and the source list with access dates.
+- `report.html` / `REPORT.md` — the full report: landscape, pain evidence, the 14-idea long list, deep dives, the one-week validation plan, assumptions/decisions, and the source list with access dates.
 - `assets/style.css` — the (only) stylesheet. System fonts, no frameworks, no JS, no cookies, no analytics.
 - `scripts/` — the small scripts that render `report.html` from `REPORT.md` and run the local site checks (link/width checks against a local server); run via `python3 scripts/build_report.py` and `python3 scripts/check_site.py`. (Generated screenshots under `build/` are gitignored.)
 
