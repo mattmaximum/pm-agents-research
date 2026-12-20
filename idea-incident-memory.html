@@ -80,7 +80,7 @@
     <thead><tr><th scope="col">Adjacent today</th><th scope="col">What they actually sell</th><th scope="col">Why it's not this</th></tr></thead>
     <tbody>
       <tr><td>incident.io (incl. AI-drafted postmortems, $25/user/mo listed in its own 2026 guide)</td><td>Incident response on chat: alerts → timeline → AI-drafted postmortem → “automatic to-do assignment”</td><td>Sells <em>incident response</em>; the to-do list dies in the same graveyard its own guide describes — no cross-incident recurrence memory, no post-incident decay tracking</td></tr>
-      <tr><td>FireHydrate / Rootly</td><td>Incident management + learning (“from incident to insight”)</td><td>Same center of gravity (during-the-fire); the long, boring <em>after</em> — weeks of chase and cross-incident rhyme — is the gap</td></tr>
+      <tr><td>FireHydrate / Rootly</td><td>Incident management + learning (“from incident to insight”)</td><td>Same center of gravity (during-the-fire). Their 2026 guides already list action-item sync and cross-incident open-item lists as features — proof the demand exists <em>and</em> a warning: the wedge must be proof-of-closure (decayed evidence → re-open) + cross-incident rhyme <em>with citations</em>, not tracking. (Their self-listed pricing guides anchor team tiers around $20–25/user/mo — treat as market hints, not audited price lists.)</td></tr>
       <tr><td>Jira/Asana/monday (and their AI drafting)</td><td>Task + workflow platforms that incident processes bolt onto</td><td>Tasks can live forever here; nothing knows that “retry budget raised to 10s” rhymes with SEV-2#41</td></tr>
       <tr><td>Opsguide-style reliability consultancies (human ops-maturity audits)</td><td>Human reliability audits (consultancies that audit ops maturity, incl. checking whether past action items were ever closed — treat wording as illustrative, not quoted from them)</td><td>The consulting wedge — proves demand exists and doubles as this idea's cheap validation route (§7)</td></tr>
     </tbody>
@@ -103,7 +103,7 @@
   <h2 id="price-h">Pricing hypothesis <span class="chip">hypothesis — not validated</span></h2>
   <div class="table-scroll">
   <table class="spec">
-    <caption>Two reasons to try per-seat here (unlike Backmatter): the buyer already price-shops in $/user/mo (the $25 anchor from incident.io's own guide; Rootly/FireHydrate list similar team tiers), and memory value scales with engineer count, not only incident count.</caption>
+    <caption>Two reasons to try per-seat here (unlike Backmatter): the buyer already price-shops in $/user/mo (the $25 anchor from incident.io's own guide and Rootly's own guides listing a $20 incident-response plan with on-call priced separately — self-listed vendor figures from their 2026 guides; treat as market hints, not audited price lists), and memory value scales with engineer count, not only incident count.</caption>
     <thead><tr><th scope="col">Hypothesis</th><th scope="col">Sketch</th><th scope="col">Why</th></tr></thead>
     <tbody>
       <tr><td><strong>Team</strong></td><td><strong>$29/user/mo</strong> flat-memory tier (cap 15 seats, monthly)</td><td>Matches the incumbent anchor while the product has one surface (chat + tracker + incident tools) instead of a console to live in</td></tr>
