@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Idea brief #4: Dependency Broker — a memory layer that keeps cross-team promises alive until they are actually kept, with receipts. A validation page, not a product page.">
+<title>Dependency Broker — cross-team promise memory (idea brief #4)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea briefs · research project · Dec 2026</small></a>
+    <nav aria-label="Site"><ul>
+      <li><a href="index.html">Start</a></li>
+      <li><a href="idea-program-memory.html">Backmatter</a></li>
+      <li><a href="idea-incident-memory.html">Round Two</a></li>
+      <li><a href="idea-delivery-history.html">Baserate</a></li>
+      <li><a href="idea-dependency-broker.html">Dependency Broker</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="report.html">Full report</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<section class="hero" aria-labelledby="h">
+  <p class="kicker">The fourth idea — shadow · candidate #4, 21/30 · status: <span class="chip" role="status">a working hypothesis, never tested</span></p>
+  <h1 id="h">The Dependency Broker</h1>
+  <p class="lede">Cross-team work doesn't stall because nobody knows who owns the dependency. It stalls because what Team A <em>promised</em> Team B goes quietly stale — the assumption underneath the promise changes, the ticket stays green, and the breakage surfaces in an escalation two weeks later. <strong>Dependency Broker keeps each cross-team promise alive — with its assumptions and proof — until it is actually kept.</strong> A validation page, not a product page.</p>
+  <p class="note"><em>Why this page exists:</em> candidate #4 scored the same as the shortlist (21/30) and shares the program-memory axis, so we ship it as a <em>shadow</em> brief rather than promote it — its wedge overlaps Backmatter's ledger (see <a href="compare.html">the comparison</a>). If Backmatter dies in testing, this is its replacement. Not a re-ranking.</p>
+</section>
+
+<section class="section" aria-labelledby="pains">
+  <h2 id="pains">What a program coordinator's day actually looks like</h2>
+  <div class="evidence">
+    <p class="src"><strong>What a program coordinator's day actually looks like</strong><br>
+    Vendor and practitioner sources, read critically: cross-team waits are treated as a <em>first-class delay category</em> by flow-analytics vendors (Keypup's dependency-tax guide: much in-flight work “sits blocked, and it shows up on no one's dashboard as blocked”; Minware's 2026 dependency-guide family: cross-team dependencies as a leading cause of missed deadlines) — and by two community sources (an Atlassian Community thread on linked-vs-tracked dependencies; a r/projectmanagement thread describing coordination time spent chasing). The 252-respondent TPM survey puts cross-project dependency reasoning in the <em>under-used</em> 38–42% band with 40% flagging Risk &amp; Dependency Management — tools aren't lacking, <em>memory</em> is.
+    <br><em>Read as illustrative: vendors sell analytics, so their pain quotes prove the pitch existed, not that budgets moved. Confidence labels and links live in the <a href="report.html">full report (§4, §5)</a>.</em></p>
+  </div>
+  <div class="card"><h3 style="margin-top:.2rem">1 · A promise, not a ticket</h3><p>“Platform team delivers the rate-limit endpoint by June 3 — <em>assuming</em> the gateway migration lands first.” The promise has an owner, a date, an assumption, and a counterparty. All four live in different tools, and nothing watches whether the combination is still true.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">2 · The silent break</h3><p>June arrives and the gateway migration quietly slipped. In the tracker, nothing is “blocked” — the dependency ticket was closed as “delivered” when the API was written. Teams that rely on dashboards can miss blocked work that shows up nowhere as blocked (Keypup's words, checked this pass — treat as their marketing, not as a verified audit).</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">3 · The escalation tax</h3><p>What then happens is program coordination by hand and by memory: escalations, Slack archaeology, “didn't you know?” — hours like the ones a r/projectmanagement thread describes a PM spending pasting whole threads into an LLM to reconcile what changed (community-sourced; not re-verifiable today — kept as illustration only, see <a href="report.html">report §2/§4</a>). The survey cohort's most-wanted next capability is “help me think through what the status <em>means</em>,” and cross-project dependency reasoning sits in the same under-used 38–42% band.</p></div>
+</section>
+
+<section class="section" aria-labelledby="why-new">
+  <h2 id="why-new">Why now, and what's actually new</h2>
+  <ul>
+    <li><strong>The reading finally works.</strong> A cross-team promise hides in three places (the ticket, the thread under it, the planning doc that quietly changed), and <em>the combination</em> was never readable, only skimmable. LLMs finally read the combination — which is why the gap below is newly reachable, not newly noticed.</li>
+    <li><strong>The market moved in one direction only.</strong> By Dec 2026 the “AI PM” cohort (Luna, Empwr, Strova, Coworked, BotPM, Lotse) ships summaries and rollups — the <em>output</em> layer — while the flow-analytics vendors (Keypup, Minware, MorningMate) watch queues and cycle time. Nobody's center of gravity is the <em>promise</em> between teams: who committed what to whom, on what assumption, still true?</li>
+    <li><strong>The pattern already proved itself in incident land.</strong> Postmortem action items got a memory layer — the same “closed ≠ resolved” failure that poisons cross-team promises. Cross-incident dependency memory is the same product idea one door down, with a bigger surface and more adoption friction.</li>
+  </ul>
+  <p class="note"><strong>Honesty, on the same page:</strong> the wider the integration surface, the further down the adoption cliff. Dependency memory touches every team's tools, so security review is the product's constant companion, and “my team will eat the cross-team noise” is a real adoption risk — teams that got burned by bot fatigue may not want any more. Those two costs belong in this brief's ledger, and they are why the demo test (bottom) must fail fast if it won't hold.</p>
+</section>
+
+<section class="section" aria-labelledby="diff">
+  <h2 id="diff">Who's already here (and why the shape still differs)</h2>
+  <div class="table-scroll"><table class="compare">
+    <caption>Checked against vendor sites 2026-12-20 (links + dates in the report). None of these treats the cross-team <em>promise</em> as the unit of memory.</caption>
+    <thead><tr><th scope="col">Already here</th><th scope="col">What it actually is</th><th scope="col">Why this isn't that</th></tr></thead>
+    <tbody>
+      <tr><td>Jira / Linear / Asana linked issues</td><td>Ownership graphs: “this ticket is blocked by that ticket”</td><td>Links carry state, not promises. “Linked ≠ tracked” is a <em>practitioner</em> complaint on Atlassian's own Community forum (checked this pass) — a link says what connects, never who promised what, on what assumption, to whom</td></tr>
+      <tr><td>Keypup · Minware · MorningMate (flow/cycle-time analytics)</td><td>Dashboards that watch queues and wait; dependency time as one delay category</td><td>Analytics read a queue. Promises are <em>relational</em> memory — a promise whose assumptions can expire is not a queue. If anything, these tools are proof the dependency pain is monetizable and <em>buyers accept subscription pricing there</em></td></tr>
+      <tr><td>Unblocked (getunblocked.com)</td><td>“Context layer for agentic software development,” answers with citations; sells to dev-tooling buyers</td><td>Closest structural neighbor — proof “answers with receipts” is a wedge — but it starts from the code, not from the program; its buyer isn't the coordination tax</td></tr>
+      <tr><td>Atlassian Rovo + Teamwork Graph</td><td>Org-wide context layer across Atlassian tools and connectors, credit-metered inside seat prices</td><td>Bundled chat/search on a graph Atlassian controls; program-to-program dependency memory for PM/PMO chairs is not its shape — but if Atlassian ever ships <em>that</em>, this brief is a feature.</td></tr>
+      <tr><td><strong>Backmatter</strong> (this site's #1)</td><td>Program memory ledger: decisions, commitments, assumptions</td><td>The hard truth: a dependency <em>is</em> a two-sided commitment with assumptions. A separate Dependency Broker risks being a <em>view</em> on Backmatter's ledger, not a second product. That's why it is a shadow, not a finalist</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="section" aria-labelledby="how">
+  <h2 id="how">How the agent works</h2>
+  <div class="card"><h3 style="margin-top:.2rem">1 · Read promises</h3><p>Connectors for trackers and docs (Jira/Linear/Asana/Notion/Slack): find two-sided commitments (“A will do X for B, under assumptions C, D”) wherever they are written — tickets, threads, planning docs. The unit is the promise, not the ticket.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">2 · Watch assumptions</h3><p>A dependency lives until its <em>assumptions</em> are false or its outcome is verified with proof. Change in an underlying assumption (migration slipped, scope halved, owner changed) re-raises the promise to <em>both</em> counterparties, with citations — instead of letting the status field stay green.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">3 · Reuse</h3><p>At kick-off for a new program, “depend on things like this” gets checked against what cross-team promises like this took <em>here</em> before — the org's own dependency history becomes planning input.</p></div>
+  <p class="note"><strong>Kill-test written before building:</strong> if any team's “blocked” picture changes only in a dashboard nobody reads, the product is dead-on-arrival — memory that changes a decision must earn its keep; <strong>a promise whose break re-opens a decision <em>is</em> the product.</strong> Same rule as the other briefs: if nobody opens the re-raise within two weeks, it has no distribution.</p>
+</section>
+
+<section class="section" aria-labelledby="who">
+  <h2 id="who">Who it's for</h2>
+  <p><strong>Who feels it:</strong> the coordination layer of multi-team programs — TPMs and PMO leads who today chase status across team boundaries; EMs whose teams get burned by upstream promises; release/launch managers whose gates wait on dependencies. <strong>Who would pay:</strong> at mid-size orgs the budget-holder is again the director/PMO chair (same buyer caveat as the others: enterprise-first, not team-plan-cheap). <strong>Buyer caveat (honest):</strong> PMO budget already sits <em>near</em> the portfolio tools that claim to track dependencies — adoption may feel “integration” more than “buy,” and the team-plan-under-$500 pricing shape stays hypothetical until tested (no pricing research done for this idea).</p>
+</section>
+
+<section class="section" aria-labelledby="pricing">
+  <h2 id="pricing">Pricing hypothesis</h2>
+  <div class="pricing-grid">
+    <div class="card"><h3 style="margin-top:.2rem">Program</h3><p><strong>$79/mo flat</strong> per program (up to ~12 tracked promises; +$29/program beyond)</p><p class="note">Dependency pain is program-shaped, not seat-shaped; a team tier for the two sides of a promise is a per-person price that punishes sharing (the trust problem of the report, §4, again). A flat program fee reads under the “team plan under $500” bar mid-market teams have used for adjacent tools (e.g. Granola's ~$50/mo team pricing; the sub-$500 pattern recurs across the tool families — keep flat until buyers object to it).</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">Department</h3><p><strong>from $299/mo</strong> — cross-program dependency graph + reuse</p><p class="note">The PMO-rollup tier: where PM is scarce or shared across programs (one PM, four programs), one ledger per person is the wedge; per-program flat undercuts “integration effort” per team.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">Pilot</h3><p><strong>$99 · one program · 30 days</strong>, success criteria named up front</p><p class="note">Cheap enough for a single PM's card, serious enough to be a real test; instrument open/re-raise counts from day one.</p></div>
+  </div>
+  <p class="note">A pricing <em>hypothesis</em> (this page): inferred from list prices of adjacent shapes (flow-analytics subscription tiers and the Rovo/Asana/ClickUp metering patterns in the report §3/§6) — not from pricing research. Both candidate shapes stay honest about one fact: <strong>metered credit pricing exists in this market today and buyers see it as metering against adoption.</strong> Keep flat, team-priced pricing until a team's card won't cover it.</p>
+</section>
+
+<section class="section" aria-labelledby="test">
+  <h2 id="test">The cheapest way to find out if anyone pays</h2>
+  <div class="card"><h3 style="margin-top:.2rem">Run</h3><p>1) Read one program's cross-team promises and assumptions (export 3 months of tickets, threads, planning docs). 2) Build the live <em>promise ledger</em>: who owes whom what, on which assumption, still true? — cited, current. 3) Price it as a <strong>$99 “dependency-ledger audit”</strong> (one program, two weeks, human-run, deliverable = ledger + re-raise rules).</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">Seed channels (plans only — nothing in this site sends anything)</h3><p>Where a coordination-layer product earns trust is where practitioners argue about process, not on a billboards:</p><p class="note">r/projectmanagement (PM-to-PM credibility) · the AI-for-TPMs Substack/LinkedIn community · PM/eng-leadership newsletters · ops-consultancy orbits (they sell audits; an audit-shaped product lands <em>downward</em> from where buyers already pay for time). Recruit pilots through the people who own the coordination tax (PM/PMO + EM chairs); where one PM serves many programs or a portfolio, the same wedge reaches PMO-rollup pricing — neither path escapes security review. <em>Recruit where trust lives.</em></p></div>
+  <div class="card"><h3 style="margin-top:.2rem">Kill-test</h3><p>Three paid ledger audits → real demand. If the ledger gets read once, then ignored — the promise memory is decorative (and you have Baserate's disease without its moat). Count <em>re-raises that reopened a decision</em>, not reads.</p></div>
+  <p style="margin-top:1rem"><a class="btn" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Dependency%20Broker%20-%20request%20early%20access&amp;labels=validation%2Cidea-4&amp;body=Does%20a%20cross-team%20promise%20or%20dependency%20ever%20go%20quietly%20stale%20on%20your%20team%3F%0AHow%20would%20you%20find%20out%20today%3F%0AWho%20owns%20escalating%20a%20broken%20dependency%20where%20you%20work%3F">Request early access (opens a prefilled GitHub issue)</a></p>
+  <p class="note">This is a validation page, not a signup form — the link opens a prefilled issue; there is no product behind it.</p>
+</section>
+
+<section class="section" aria-labelledby="obj">
+  <h2 id="obj">“I wouldn't pay for this because…”</h2>
+  <details class="card"><summary><strong>“Jira links already express dependencies.”</strong></summary><p>They express <em>structure</em>. Blocked-by links say what connects, never what was promised, on what assumption, or when the assumption died. The practitioner complaint (linked ≠ tracked; blocks nobody sees) says the link layer failed in practice — memory has to watch assumptions, not connect tickets.</p></details>
+  <details class="card"><summary><strong>“My team won't pay to watch another team's dashboard.”</strong></summary><p>True — team-plan pricing is exactly what the market skips (per the report's pricing note); that's why this starts program-flat, why re-raises go to <em>both</em> counterparties only when evidence changes, and why the two-week open-count kill-test exists. A memory that nobody reads is decoration.</p></details>
+  <details class="card"><summary><strong>“Flow-analytics tools would bolt this on.”</strong></summary><p>Plausible — cycle-time dashboards can add dependency <em>display</em>. The defensible layer is smaller than the category and sits underneath the display: <em>which specific promises exist between teams and when one quietly stopped being true</em>, with receipts. That's why this brief is a shadow: its wedge overlaps Backmatter's ledger (dependency = two-sided commitment), which makes it a replacement for #1 rather than a fourth product.</p></details>
+  <details class="card"><summary><strong>“Bot fatigue again — my team's inbox already drowns in escalations.”</strong></summary><p>Same risk as Backmatter, one notch sharper for cross-team spam. Hard rule against noise: re-raise only on a <em>changed assumption with evidence</em> (a slipped migration, a halved scope, an owner change), never on status churn.</p></details>
+</section>
+
+<section class="section" aria-labelledby="rel">
+  <h2 id="rel">Related</h2>
+  <ul>
+    <li><a href="idea-program-memory.html">Backmatter</a> — the ledger whose first feature could <em>be</em> this; read before building either.</li>
+    <li><a href="compare.html">Compare the ideas</a> — scoring and reasoning.</li>
+    <li><a href="report.html">Full report</a> — sources, access dates, and a running log of decisions (it records that the delegated research sweep died early, and that §4's cross-team evidence stayed single-pass because of that).</li>
+  </ul>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Research compiled Dec 20, 2026 · static site, no tracking, no cookies, system fonts only.<br>Working codename; no trademark clearance searched. Pricing is a labeled hypothesis. <a href="compare.html">Compare</a> · <a href="report.html">Report</a> · <a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
