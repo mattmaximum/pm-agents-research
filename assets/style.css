@@ -79,6 +79,8 @@ h3 { font-size: 1.06rem; margin: 1.6rem 0 .5rem; }
 p { margin: 0 0 1rem; }
 a { color: var(--accent-ink); }
 code, samp { font-family: var(--mono); font-size: .86em; background: rgba(25,22,18,.06); padding: .12em .4em; border-radius: 4px; word-break: break-word; }
+main p, main li, main code { overflow-wrap: anywhere; }
+main { min-width: 0; }
 pre code { display: block; background: rgba(25,22,18,.055); padding: .9em 1em; border-radius: 8px; white-space: pre-wrap; word-break: break-word; }
 
 .chip {
