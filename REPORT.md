@@ -168,3 +168,16 @@ The useful question for an entrant is not "who competes with what" but **where d
 14. Unblocked marketing (getunblocked.com) + Coworked PRNewswire (May 2026) + Global Project Leader (PMO shortage + Harmony integrations) + BotPM Product Hunt + Lotse G2 listing + MA-PMO PyPI (AGPL) + pm-ai-toolkit (GitHub) — the crowded-lane picture; **several of these were single-pass, single-source; treat as pointers**
 15. Memory-infrastructure comparisons — cognee.ai memory-layer and stateful-agent guides; agentscamp.com memory comparison; effloow.com memory latency/recall benchmarks
 16. pm-synapse (living-spec onboarding guide), usebrief (feature-history onboarding), sugarbug.ai (connected-context onboarding), Pavlyshyn (cognitive-debt essay, quoting Nygard's ADR essay Nov-2011) — onboarding/decision-context chain
+
+**Interview script (all four briefs share this spine; recruit via r/projectmanagement, the AI-for-TPMs readership and LinkedIn PM/eng-lead circles — outreach NOT sent, this is a plan):**
+1. Walk me through how your last program's status got assembled — who told you what, and how did you find out?
+2. When was the last time a decision got re-litigated or a promise quietly dropped? What did it cost?
+3. Who chases those things now, and how many hours a week do they spend? (If nobody chases them, say so plainly — that is also a result.)
+4. Have you built a workaround — ChatGPT pastes, a tracker bot, a spreadsheet? What does it cost you to maintain?
+5. Who would *sign* the bill for this, and who would *champion* it? Are they the same person?
+6. If I built this and it were right, where would it live in your week — and what would have to be true for you not to turn it off?
+
+**Kill metrics (per page, measured from day one, not vibes):** Backmatter → ledger queries opened in week 2 (quiet = dead-on-arrival). Round Two → three *paid* Graveyard Audits = real demand; polite disinterest = a result. Baserate → calibration reports that get used, not filed — one that changes a live estimate is worth more than ten that are read once. Dependency Broker → re-raises that reopen a real decision (a promise nobody re-checks is decoration).
+
+**Seeding rule (learned the hard way this week):** trust lives where people debate process, not where logos are cheap. r/projectmanagement (PM-to-PM credibility), ops-consultancy orbits and the PM-for-hire marketplaces (they *are* the buying committee of one), the AI-for-TPMs and PM-leadership newsletters, r/ExperiencedDevs only as a secondary channel — its "one engineer + ChatGPT = ten" mood is the *opposite* of a "one more bot" pitch, and this project's own weakest evidence chain (the non-re-verifiable forum quotes, §2/§4) came from mining threads there.
+
