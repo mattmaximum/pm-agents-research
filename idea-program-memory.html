@@ -28,6 +28,7 @@
 </header>
 
 <main id="main">
+<nav class="pagebar" aria-label="Page"><div class="wrap"><a href="index.html">Start</a><a href="compare.html">Compare</a><a href="report.html">Full report</a><a href="#main">Jump to top</a></div></nav>
 <div class="wrap">
 
 <section class="hero">
@@ -53,11 +54,11 @@
     </div>
     <div class="card">
       <h3 style="margin-top:.2rem">Why the tools didn't fix it</h3>
-      <p>The missing piece is <em>current</em>, <em>shared</em> state — not a faster chat box. Practitioners already improvise it by hand: one widely-read r/projectmanagement thread describes a PM pasting whole program threads into an LLM each week to reconcile scope, dates and budget changes, and a practitioner survey's representative quote goes further — the wanted unlock was <em>“not to generate the status report, but to help me think through what the status actually means.”</em> (Thread quote is community-sourced and could not be re-verified on 2026-12-20 — Reddit walls off anonymous reads — so the brief never leans on it; the survey quote is re-verifiable, see the <a href="report.html#pains">report's evidence §4</a>.) A tool that maintains the record is different in kind from a chat that consumes it again.</p>
+      <p>The missing piece is <em>current</em>, <em>shared</em> state — not a faster chat box. Practitioners already improvise it by hand: one widely-read r/projectmanagement thread describes a PM pasting whole program threads into an LLM each week to reconcile scope, dates and budget changes, and a practitioner survey's representative quote goes further — the wanted unlock was <em>“not to generate the status report, but to help me think through what the status actually means.”</em> (Thread quote is community-sourced and could not be re-verified on 2026-12-20 — Reddit walls off anonymous reads — so the brief never leans on it; the survey quote is re-verifiable, see the <a href="report.html#pains">report's evidence §4</a>.) The pattern is corroborated elsewhere though: Zenhub's AI-PM comparison describes the same weekly scope/date/budget reconciliation ritual in tools that keep their own plan (Empwr, Telos, Align), and its own Thor prompts for approval on changes over ~$5k — cross-checked 2026-12-20. A tool that maintains the record is different in kind from a chat that consumes it again.</p>
       <p>Two structural shifts make this newly buildable:</p>
       <ul>
         <li><strong>Memory infrastructure commoditized.</strong> Temporal knowledge graphs and agent-memory layers (Zep/Graphiti's bi-temporal facts — expired facts are first-class; Letta's MemFS; Mem0) now exist as plumbing — cheap to build on, and therefore <em>not the moat.</em></li>
-        <li><strong>Buyers moved.</strong> In the 252-respondent TPM survey, ~41% each cite integration friction, security policy and lack of tool access as blockers — but only ~9% cite skepticism about AI itself. Teams aren't anti-AI; they're blocked on tools that <em>keep up with their context</em>, not tools that generate more of it.</li>
+        <li><strong>Buyers moved.</strong> In the 252-respondent TPM survey (re-read 2026-12-20), ~41% each cite integration friction, security policy and lack of tool access as blockers — but only ~9% cite skepticism about AI itself, and only four respondents (2 of 252… four, by the self-reported count) neither use nor trust AI. The one individual-level blocker named next was competence, not motivation: 34% say they don't know how to use AI effectively. Teams aren't anti-AI; they're blocked on tools that <em>keep up with their context</em>, not tools that generate more of it.</li>
       </ul>
     </div>
   </div>

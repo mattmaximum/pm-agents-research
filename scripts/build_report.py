@@ -89,7 +89,7 @@ def main():
             'long list, deep dives, sources.">\n<title>Full report — Program agents with memory (research project)</title>\n'
             '<link rel="stylesheet" href="assets/style.css">\n</head>\n<body>\n'
             '<a class="skip-link" href="#main">Skip to content</a>\n' + NAV +
-            '\n<main id="main">\n<div class="wrap prose">\n' + body +
+            '\n<main id="main">\n<nav class="pagebar" aria-label="Page"><div class="wrap"><a href="index.html">Start</a><a href="compare.html">Compare</a><a href="report.html">Full report</a><a href="#main">Jump to top</a></div></nav>\n<div class="wrap prose">\n' + body +
             '\n</div>\n</main>\n<footer class="site-foot"><div class="wrap"><p>Research compiled Dec 20, 2026 · static site, '
             'no tracking, no cookies, system fonts only. · <a href="index.html">All ideas</a> · '
             '<a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p></div></footer>\n</body>\n</html>\n')
