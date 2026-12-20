@@ -50,10 +50,15 @@ def convert(md: str) -> str:
         m = re.match(r'^(\s*)([-*]|\d+\.)\s+(.*)$', ln)
         if m:
             flush()
-            indent, marker, text = m.groups()
-            tag = 'li'
-            out.append(f'<{tag} class="{"ol" if marker[0].isdigit() else "ul"}">' + inline(text) + f'</{tag}>')
-            i += 1; continue
+            ordered = m.group(2)[0].isdigit()
+            tag = 'ol' if ordered else 'ul'
+            items = []
+            while i < len(lines):
+                mm = re.match(r'^(\s*)([-*]|\d+\.)\s+(.*)$', lines[i])
+                if not mm or (mm.group(2)[0].isdigit() != ordered): break
+                items.append('<li>' + inline(mm.group(3)) + '</li>'); i += 1
+            out.append(f'<{tag}>' + ''.join(items) + f'</{tag}>')
+            continue
         if ln.startswith('> '):
             flush(); out.append('<blockquote>' + inline(ln[2:]) + '</blockquote>'); i += 1; continue
         buf.append(inline(ln)); i += 1
