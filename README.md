@@ -1,6 +1,6 @@
 # Program Agents, With Memory — idea briefs (research project)
 
-A one-researcher-and-one-agent research project, compiled Dec 20, 2026, answering one question: **is there a defensible SaaS product in AI agents for technical program management, PMO work, and engineering teams — with persistent memory as the core idea — and which three shapes of it are strongest?** It contains no product, no customers, and no revenue claims: it is an evidence trail (what I could trace back to a source, with dates and confidence labels) plus six idea briefs — three to chase, one kept as its shadow, and two extension briefs added after the original shortlist — written as validation pages, not marketing.
+A one-researcher-and-one-agent research project, compiled Dec 20, 2026, answering one question: **is there a defensible SaaS product in AI agents for technical program management, PMO work, and engineering teams — with persistent memory as the core idea — and which three shapes of it are strongest?** It contains no product, no customers, and no revenue claims: it is an evidence trail (what I could trace back to a source, with dates and confidence labels) plus eight idea briefs — three to chase, one kept as its shadow, and four extension briefs added after the original shortlist — written as validation pages, not marketing.
 
 **Live site (no login, no tracking):** https://mattmaximum.github.io/pm-agents-research/
 
@@ -11,6 +11,8 @@ A one-researcher-and-one-agent research project, compiled Dec 20, 2026, answerin
 - `idea-delivery-history.html` — **Baserate**, the team's delivery track record (estimate-vs-actual memory).
 - `idea-escalation-memory.html` — **Escalation Memory** (#5, extension, provisional 22/30): the escalation queue as memory — pattern, resolution history, earlier alarm.
 - `idea-toolchain-memory.html` — **Toolchain Memory** (#6, extension, provisional 20/30): the metered machine stack as a dependency graph — tools, credits, access, quotas.
+- `idea-handoff-memory.html` — **Handoff Memory** (#7, extension, provisional 20/30): who knew what, and the maintained handoff artifact for inheriting or leaving a program.
+- `idea-obligation-memory.html` — **Obligation Memory** (#8, extension, provisional 19/30): the delivery half of promise memory — plans vs contractual commitments, across engagements.
 - `idea-dependency-broker.html` — **The Dependency Broker** (shadow brief, 21/30): cross-team promise memory. It scored with the shortlist but stayed a *shadow* — its ledger overlaps Backmatter's, so it reads as that idea's replacement, not a fourth product.
 - `compare.html` — the ideas side by side, with the scoring rubric and the reasoning a skeptic should push back on.
 - `report.html` / `REPORT.md` — the full report: landscape, pain evidence, the 14-idea long list, deep dives, the one-week validation plan, assumptions/decisions, and the source list with access dates.
