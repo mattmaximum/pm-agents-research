@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Idea brief #9 (extension): Risk Memory — the prediction ledger: assumptions and risks as testable claims, outcomes as evidence, severity calibration per team over time. A validation page, not a product page.">
+<title>Risk Memory — the prediction ledger (idea brief #9)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Program Agents, With Memory<small>Idea briefs · research project · Dec 2026</small></a>
+    <nav aria-label="Site"><ul>
+      <li><a href="index.html">Start</a></li>
+      <li><a href="idea-program-memory.html">Backmatter</a></li>
+      <li><a href="idea-incident-memory.html">Round Two</a></li>
+      <li><a href="idea-delivery-history.html">Baserate</a></li>
+      <li><a href="idea-dependency-broker.html">Dependency Broker</a></li>
+      <li><a href="idea-escalation-memory.html">Escalation Memory</a></li>
+      <li><a href="idea-toolchain-memory.html">Toolchain Memory</a></li>
+      <li><a href="idea-handoff-memory.html">Handoff Memory</a></li>
+      <li><a href="idea-obligation-memory.html">Obligation Memory</a></li>
+      <li><a href="idea-risk-memory.html">Risk Memory</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="report.html">Full report</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+<nav class="pagebar" aria-label="Page"><div class="wrap"><a href="index.html">Start</a><a href="compare.html">Compare</a><a href="report.html">Full report</a><a href="#main">Jump to top</a></div></nav>
+<div class="wrap">
+
+<section class="hero" aria-labelledby="h">
+  <p class="kicker">Candidate #9 · extension brief, added 2026-12-21 · provisional 21/30 on the fixed rubric · status: <span class="chip" role="status">a working hypothesis, never tested</span></p>
+  <h1 id="h">Every project writes down what could go wrong. Almost none remember what did.</h1>
+  <p class="lede">Risk registers are written at kickoff, scored once, and buried under status meetings. Lessons-learned documents exist in every organization that has ever run a retrospective — and almost nobody can produce evidence they were read twice. The knowledge that would change the next decision isn't the list; it's the <em>record of prediction against reality</em>: what we assumed, what we scored it at, what actually happened, and what that says about this team's calibration ("this group's severity calls run optimistic by a third"). <strong>Risk Memory is the prediction ledger: assumptions and risks as testable claims, outcomes kept as evidence, calibration per team and program over time.</strong> A validation page, not a product page.</p>
+  <p class="note"><em>Why this page exists:</em> an <em>extension</em> brief — swept and added after the original shortlist was locked, scored provisionally on the same fixed six-factor rubric (21/30), not re-ranked (<a href="compare.html">see the comparison</a>). It is deliberately distinct from <a href="idea-delivery-history.html">Baserate</a> (estimation record: how long things took) and <a href="idea-incident-memory.html">Round Two</a> (postmortem follow-through: what happens after the incident). This one sits before both: <em>what we predicted, versus what the world did.</em></p>
+</section>
+
+<section class="section" aria-labelledby="exists">
+  <h2 id="exists">What exists — and what it actually keeps</h2>
+  <div class="evidence">
+    <p class="src"><strong>The capture side is mature; the reuse side is unevidenced.</strong> Register-class tooling keeps shipping: Merlin Project's register carries "Did Occur, Cost, Delay and Lessons Learned" fields, with an MCP server giving an AI read access to the register it sits on — and the vendor's own guide concedes "An AI speeds up risk management. It does not get any smarter than the register and archive it reads from." (<em>evidenced — vendor page fetched 2026-12-21</em>). Enterprise GRC/ERM platforms own the compliance-shaped register (<em>category named; vendor pages unreachable this pass — 500s and redirects — so this row is secondary-citation</em>). Institutional lessons-learned capture is older than the tools: the US Army's Center for Army Lessons Learned dates to 1985; NASA and ESA run formal lessons programs (<em>evidenced for the fact of the programs — Wikipedia "Lessons learned", fetched 2026-12-21</em>). What we could <em>not</em> find this pass: any evidence, from any of them, about <em>reuse rates</em> — whether the archive changed a later decision. That absence is not proof the archives fail; it is proof nobody measures the thing this brief would sell.</p>
+  </div>
+  <div class="card"><h3 style="margin-top:.2rem">1 · The assumption nobody scored</h3><p>Estimates rest on assumptions — "the API migration slips two weeks, not four"; "support needs one FTE, not three." These live in heads and slide decks, unscored and untestable, until the day one of them is wrong enough to matter.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">2 · The risk that fired and left no trace</h3><p>A register entry marked "Did Occur" is a line item in a dead document. Nobody asks the three questions that would make it memory: how bad was it versus the score, did the trigger fire earlier than flagged, and which response actually worked?</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">3 · The calibration nobody calculates</h3><p>If a team's severity calls run optimistic by a third, every future register from that team is hyped-down evidence. The correction exists — in the outcomes — but no one assembles it, so each program re-learns its own house bias from scratch.</p></div>
+</section>
+
+<section class="section" aria-labelledby="why">
+  <h2 id="why">Why now, and what's genuinely new</h2>
+  <ul>
+    <li><strong>The practice frontier is moving from register to intelligence.</strong> A 2026 PM World Journal article argues it directly: "A risk register by itself does not protect project value. Its value comes from the decisions it informs and the actions those decisions trigger" — and that what the project learns "today should improve what it senses tomorrow" (<em>secondary-citation: quoted from research notes; the article PDF was not re-fetched 2026-12-21</em>). The profession has named the problem; it hasn't shipped the memory.</li>
+    <li><strong>Today's AI answer is prompts over artifacts.</strong> Current practice feeds "the approved project plan, risk register, assumptions log, recent status reports" to an AI as context for advice (<em>secondary-citation — PMI blog prompt set, Oct 2026, via research notes</em>). That is reading the dead documents faster. It is not accumulating outcomes, and it cannot calibrate a team against its own history.</li>
+    <li><strong>The calibration warning is already public.</strong> A 2026 consultancy read of the GPM study notes that willingness is high while use lags — and that "a model that learns from the past also inherits its weaknesses: if earlier estimates were systematically too optimistic, the new suggestion will be too" (<em>secondary-citation</em>). Calibration isn't a nice-to-have; it's the error the whole idea has to solve.</li>
+    <li><strong>Honest gap statement:</strong> <em>we did not run a full marketplace search this pass</em> (no search engines reachable in the sweep; absence-of-product is labeled a guess, not a finding). If a live, reviewed product already does cross-project assumption→outcome→calibration, that kills this brief's first claim — the falsifier below is written to catch exactly that.</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="adjacent">
+  <h2 id="adjacent">Who's already adjacent</h2>
+  <div class="table-scroll"><table class="compare">
+    <caption>Checked 2026-12-21 where fetchable; labels per row. None of these keeps the prediction ledger.</caption>
+    <thead><tr><th scope="col">Already here</th><th scope="col">What it actually is</th><th scope="col">Why this isn't that</th></tr></thead>
+    <tbody>
+      <tr><td>PM-tool risk registers (Merlin-class, Jira add-ons like Risk Radar)</td><td>Register fields, scoring, and now AI read access via MCP (<em>vendor page fetched; Jira add-on headline only — secondary</em>)</td><td>Per-project containers. The register ends when the project does; the calibration across projects has no home</td></tr>
+      <tr><td>Enterprise GRC / ERM suites</td><td>Org-wide compliance registers, control mapping, audit trails (<em>category named, vendor pages unreachable this pass — secondary-citation</em>)</td><td>Compliance-shaped and org-wide; not workflow-native to delivery decisions, and not built to say "this team's severity calls run hot"</td></tr>
+      <tr><td>Lessons-learned programs (Army CALL, NASA/ESA)</td><td>Formalized capture infrastructure, decades old (<em>evidenced for existence</em>)</td><td>Capture without retrieval is the documented failure mode — and nobody publishes reuse rates. The product is the reuse loop, not another archive</td></tr>
+      <tr><td>AI over existing artifacts (PMI-style prompt practice)</td><td>LLM advice reading register + assumptions log + status reports (<em>secondary-citation</em>)</td><td>Reads the documents faster; forgets everything next session; no outcomes, no calibration, no cross-program memory</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="section" aria-labelledby="how">
+  <h2 id="how">How the agent works</h2>
+  <div class="card"><h3 style="margin-top:.2rem">1 · Capture assumptions and risks as testable claims</h3><p>Each entry gets a predicted outcome, a severity, a trigger condition, and the evidence it rests on — parsed from plans, registers and meeting artifacts, confirmed by the owner. A claim you can't test isn't memory; it's noise.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">2 · Score reality when it lands</h3><p>Did it occur? How bad versus the score? Did the trigger fire when flagged, early, or late? Each resolved claim becomes an outcome record with provenance — the raw material no register keeps.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">3 · Calibrate, then push early warnings</h3><p>Per team and per program: severity calibration, trigger reliability, response effectiveness. When a similar claim appears again, the warning arrives with evidence: "your last three migration assumptions slipped; you scored this one low."</p></div>
+  <p class="note"><strong>Kill-test written before building:</strong> if calibration warnings never change a severity score, a mitigation plan, or a go/no-go decision, the product is a prettier register. Count decisions changed, not warnings sent. And the sharpest failure mode is public already — a model inheriting past optimism (secondary, above); the first false confidence kills trust permanently.</p>
+</section>
+
+<section class="section" aria-labelledby="who">
+  <h2 id="who">Who it's for</h2>
+  <p><strong>Who feels it:</strong> PMO and program leads who have watched the same class of risk land twice; risk analysts whose registers are scored once and never revisited. <strong>Who would pay:</strong> the program-operations or PMO budget — the same buyer family as Backmatter and Baserate. <strong>Buyer caveat (honest):</strong> risk tooling budget may sit in GRC/ERM ownership (<em>unverified this pass — the GRC pages were unreachable; if true, that's the first sales problem to solve, and the validation plan asks it directly</em>).</p>
+</section>
+
+<section class="section" aria-labelledby="pricing">
+  <h2 id="pricing">Pricing hypothesis</h2>
+  <div class="pricing-grid">
+    <div class="card"><h3 style="margin-top:.2rem">Program</h3><p><strong>$149/mo flat</strong> per program (up to ~5 live assumption sets)</p><p class="note">Flat, team-shaped — the site's standing thesis against per-seat AI metering holds here too.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">Portfolio</h3><p><strong>$499/mo</strong> — cross-program calibration + risk-pattern library</p><p class="note">The calibration ledger is the defensible asset; the portfolio tier is where it compounds.</p></div>
+    <div class="card"><h3 style="margin-top:.2rem">Pilot</h3><p><strong>$99 · one program · two weeks</strong> — a human-run prediction-ledger audit</p><p class="note">The audit's punchline: "here are your four most-optimistic assumptions and what the last two did."</p></div>
+  </div>
+  <p class="note">A pricing <em>hypothesis</em> (labeled guess): inferred from adjacent PM-tool shapes — not from pricing research. No price on this page has been tested with a buyer.</p>
+</section>
+
+<section class="section" aria-labelledby="test">
+  <h2 id="test">The cheapest way to find out</h2>
+  <div class="card"><h3 style="margin-top:.2rem">Kill criteria (written before the interviews)</h3><p><strong>K1:</strong> a live, well-reviewed cross-project risk-memory/calibration product exists → kill (the first claim falls). <strong>K2:</strong> ≥6 of 10 program leads, asked how they reuse assumption logs today, answer "We already get that from X" → the pain is solved by existing tools. <strong>K3:</strong> pilots mute calibration warnings after the first false alarm → trust cliff; stop. <strong>K4:</strong> every route to budget ends at "check with ERM/compliance" → wrong buyer; stop or re-scope to audit services.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">Run</h3><p>1) A real search sweep (marketplaces + G2/Capterra) — the gap claim is currently a guess, so test it with the same skepticism as the demand. 2) Ten problem interviews: <em>which assumption from last quarter was wrong, and what would you have done differently with that in front of you at kickoff?</em> 3) One paid prediction-ledger audit on a real program, with the calibration math shown.</p></div>
+  <div class="card"><h3 style="margin-top:.2rem">Seed channels (plans only — nothing on this site sends anything)</h3><p>PMO/risk-analyst communities, PMI chapter risk groups, and program-operations circles where "we saw this coming" is the recurring lament.</p></div>
+  <p style="margin-top:1rem"><a class="btn" href="https://github.com/mattmaximum/pm-agents-research/issues/new?title=Risk%20Memory%20-%20request%20early%20access&amp;labels=validation%2Cidea-9&amp;body=Which%20assumption%20from%20last%20quarter%20was%20wrong%2C%20and%20what%20would%20you%20have%20done%20differently%20with%20it%20in%20front%20of%20you%20at%20kickoff%3F%0AWhere%20does%20your%20team%27s%20history%20of%20prediction-vs-outcome%20live%20today%3F">Request early access (opens a prefilled GitHub issue)</a></p>
+</section>
+
+<section class="section" aria-labelledby="obj">
+  <h2 id="obj">“I wouldn't pay for this because…”</h2>
+  <details class="card"><summary><strong>“Registers already exist.”</strong></summary><p>True — and they are the category's problem, not this brief's moat. Registers are per-project static documents; the product here is the cross-project ledger of outcomes and calibration, which no register (or register add-on) has ever kept. If a register vendor ships exactly that, this brief says so in K1.</p></details>
+  <details class="card"><summary><strong>“Nobody reads lessons learned.”</strong></summary><p>The strongest objection, and the research notes are blunt: zero reuse statistics were found, and our base cannot yet rebut it. Partial counter: the named failure mode is <em>capture without retrieval</em> — which is an argument for a retrieval-and-calibration product, not a second archive. But this objection stays open until the interviews close it; treating it as answered would be the dishonest move.</p></details>
+  <details class="card"><summary><strong>“Risk budgets sit in GRC, not PMO.”</strong></summary><p>Possibly true — the GRC vendor pages were unreachable this pass, so this is labeled unverified. If true it shapes the go-to-market (sell to the PMO as an audit; integrate with GRC later) rather than killing the idea. It is K4 in the test plan for exactly this reason.</p></details>
+  <details class="card"><summary><strong>“Calibration data is too thin, and the model inherits our optimism.”</strong></summary><p>Both halves are real. Thin data: the ledger must work from a handful of resolved claims, showing confidence intervals, not fake precision. Inherited optimism: the calibration report exists specifically to expose the bias the model would otherwise carry — "your severity calls run optimistic by a third" is the product, not a footnote.</p></details>
+</section>
+
+<section class="section" aria-labelledby="rel">
+  <h2 id="rel">Related</h2>
+  <ul>
+    <li><a href="idea-transaction-memory.html">Transaction Memory</a> — the sibling extension: persistent deal memory across the seams.</li>
+    <li><a href="idea-delivery-history.html">Baserate</a> — estimation-vs-actual memory; this brief is prediction-vs-outcome memory.</li>
+    <li><a href="idea-incident-memory.html">Round Two</a> — what happens after the incident; this one is about what should have been seen before.</li>
+    <li><a href="compare.html">Compare the ideas</a> · <a href="report.html">Full report</a> — sources, labels, and the fetch log.</li>
+  </ul>
+</section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Research compiled Dec 20–21, 2026 · static site, no tracking, no cookies, system fonts only.<br>Working codename; no trademark search performed. Pricing is a labeled hypothesis. <a href="compare.html">Compare</a> · <a href="report.html">Report</a> · <a href="https://github.com/mattmaximum/pm-agents-research">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
